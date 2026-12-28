@@ -1,0 +1,14 @@
+# big artifacts never ride git — each worktree symlinks these from the shared root
+data/
+out/
+checkpoints/
+logs/
+*.pth
+*.pt
+*.safetensors
+*.npz
+*.ckpt
+__pycache__/
+.venv/
+.DS_Store
+worktrees/
