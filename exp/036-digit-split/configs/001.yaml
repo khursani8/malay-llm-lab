@@ -1,0 +1,11 @@
+# experiment family: 036-digit-split (forked from main)
+desc: 'Q2 from 2026-11-28 — the oldest registered prediction in the queue'
+hypothesis: 'digit-split BPE trades fertility for uniform number coverage'
+prediction: 'fertility 3.30-3.45 c/t (hit vs 3.62 baseline); digit-coverage >95%; round-trip 100/100'
+trainer: 'trainer/train_tokenizer.py (sed-copy with digit-split preprocessing)'
+data: 'data/tok16k_sample.jsonl (the same 1.5GB head sample as Q24b)'
+params:
+  vocab_size: 8192
+  digit_regex: '([0-9])'   # split every digit into its own token-space unit
+  tokenizer_dir: '../model_ms_digitsplit/'
+issue: 22
