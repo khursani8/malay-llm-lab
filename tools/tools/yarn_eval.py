@@ -4,11 +4,11 @@ model's NATIVE YaRN (precompute_freqs_cis rope_scaling path). Modes: none
 held-out long text. Buffers reassigned the same way the model's own forward
 does it (plain assignment, line-224 idiom)."""
 import sys, json, math, itertools, torch
-sys.path.insert(0, '/home/sani/work/minimind')
+sys.path.insert(0, '/home/sani/malay-llm-lab')
 from transformers import AutoTokenizer
 from model.model_minimind import MiniMindForCausalLM, MiniMindConfig, precompute_freqs_cis
 
-R = '/home/sani/work/minimind'
+R = '/home/sani/malay-llm-lab'
 MAXLEN = 8200
 tok = AutoTokenizer.from_pretrained(f'{R}/model_ms')
 model = MiniMindForCausalLM(MiniMindConfig(vocab_size=len(tok)))

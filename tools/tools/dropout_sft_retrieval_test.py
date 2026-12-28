@@ -2,11 +2,11 @@
 This is what the user designed: dropout prevents exact-text memorization during
 pretraining, SFT teaches extraction, then we test if facts are retrievable."""
 import sys, json, subprocess, torch
-sys.path.insert(0, '/home/sani/work/minimind')
+sys.path.insert(0, '/home/sani/malay-llm-lab')
 from transformers import AutoTokenizer
 from model.model_minimind import MiniMindConfig, MiniMindForCausalLM
 
-R = '/home/sani/work/minimind'
+R = '/home/sani/malay-llm-lab'
 W = '/home/sani/work/out'
 tok = AutoTokenizer.from_pretrained(f'{R}/model_ms')
 facts = json.load(open(f'{R}/data/exp007_facts_test.json'))

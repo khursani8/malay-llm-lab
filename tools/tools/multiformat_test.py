@@ -9,11 +9,11 @@ Formats:
   4. new_context: fact embedded in a novel sentence context
 """
 import sys, json, random, torch
-sys.path.insert(0, '/home/sani/work/minimind')
+sys.path.insert(0, '/home/sani/malay-llm-lab')
 from transformers import AutoTokenizer
 from model.model_minimind import MiniMindConfig, MiniMindForCausalLM
 
-R = '/home/sani/work/minimind'
+R = '/home/sani/malay-llm-lab'
 W = '/home/sani/work/out'
 tok = AutoTokenizer.from_pretrained(f'{R}/model_ms')
 facts = json.load(open(f'{R}/data/exp007_facts_v2.json'))

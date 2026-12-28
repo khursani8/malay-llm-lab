@@ -1,6 +1,6 @@
 
 import json, html, re
-d = json.load(open("/home/sani/work/minimind/exp/hf_thread_41847.json"))
+d = json.load(open("/home/sani/malay-llm-lab/exp/hf_thread_41847.json"))
 print("TITLE:", d.get("title"))
 print("CREATED:", d.get("created_at"))
 print("POSTS:", d.get("posts_count"))

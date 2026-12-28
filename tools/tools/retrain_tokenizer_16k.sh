@@ -5,7 +5,7 @@
 # drive train_tokenizer.py via a sed-edited copy, then fertility-compare vs
 # model_ms/8192 on a fresh 1.2M-char holdout from corpus tail docs.
 set -u
-R=/home/sani/work/minimind
+R=/home/sani/malay-llm-lab
 LOG=$R/logs/tok16k.log
 PY=$R/.venv/bin/python
 log() { echo "[q24 $(date '+%F %T')] $*" >> "$LOG"; }

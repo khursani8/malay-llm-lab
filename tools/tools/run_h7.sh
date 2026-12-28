@@ -1,16 +1,16 @@
 #!/usr/bin/env bash
 set -u
-R=/home/sani/work/minimind
+R=/home/sani/malay-llm-lab
 cd "$R/trainer"
 "$R/.venv/bin/python" train_pretrain_packed_muon.py --tokenizer_path ../model_ms --data_path ../data/q26_corpus.jsonl --hidden_size 768 --num_hidden_layers 8 --epochs 1 --max_seq_len 340 --batch_size 32 --accumulation_steps 8 --learning_rate 5e-4 --muon_lr 0.0104 --log_interval 500 --save_interval 999999 --norm_log_interval 100 --save_weight q35_muon8x > "$R/logs/q35_muon8x.log" 2>&1
 cd "$R"
 "$R/.venv/bin/python" - <<'PYEOF' > "$R/logs/h7_verdict.log" 2>&1
 import sys, json, torch, re
-sys.path.insert(0, '/home/sani/work/minimind')
+sys.path.insert(0, '/home/sani/malay-llm-lab')
 from transformers import AutoTokenizer
 from model.model_minimind_packed import MiniMindConfig as PCfg, MiniMindForCausalLM as PMCausalLM
 from dataset.packed_dataset import PackedPretrainDataset, packed_collate
-R = '/home/sani/work/minimind'
+R = '/home/sani/malay-llm-lab'
 tok = AutoTokenizer.from_pretrained(f'{R}/model_ms')
 ds = PackedPretrainDataset(f'{R}/dataset/ms_holdout_2k.jsonl', tok, max_length=340)
 def hp(m):

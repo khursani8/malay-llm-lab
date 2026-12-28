@@ -1,11 +1,11 @@
 """THE CORRECT TEST: dropout-pretrained → SFT → fact retrieval through chat.
 Tests the user's hypothesis: dropout makes knowledge more extractable."""
 import sys, json, torch
-sys.path.insert(0, '/home/sani/work/minimind')
+sys.path.insert(0, '/home/sani/malay-llm-lab')
 from transformers import AutoTokenizer
 from model.model_minimind import MiniMindConfig, MiniMindForCausalLM
 
-R = '/home/sani/work/minimind'
+R = '/home/sani/malay-llm-lab'
 W = '/home/sani/work/out'
 tok = AutoTokenizer.from_pretrained(f'{R}/model_ms')
 facts = json.load(open(f'{R}/data/exp007_facts_test.json'))

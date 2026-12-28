@@ -5,7 +5,7 @@
 # This unit: (1) waits for CUDA health, (2) re-runs the Path B eval that died,
 # (3) runs the Q17 exam-format chain. Logs to logs/post_reboot_chain.log.
 set -u
-R=/home/sani/work/minimind
+R=/home/sani/malay-llm-lab
 LOG=$R/logs/post_reboot_chain.log
 
 log() { echo "[recover $(date '+%F %T')] $*" >> "$LOG"; }

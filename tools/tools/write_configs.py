@@ -3,7 +3,7 @@ Retroactive configs use ACTUAL hyperparameters — marked retroactive: true."""
 import yaml
 from pathlib import Path
 
-R = Path('/home/sani/work/minimind')
+R = Path('/home/sani/malay-llm-lab')
 C = {}
 
 C[('000_tokenizer', '001_ms8192')] = {

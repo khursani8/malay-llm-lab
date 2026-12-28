@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Q21c: long-completion GRPO (explanation+letter), chained behind q21d.
 set -u
-R=/home/sani/work/minimind
+R=/home/sani/malay-llm-lab
 LOG=$R/logs/q21c_grpo.log
 PY=$R/.venv/bin/python
 V2SUFFIX=$'\nJelaskan dalam satu ayat, kemudian tulis huruf jawapan sahaja pada baris akhir.'

@@ -1,11 +1,11 @@
 """MalayMMLU 0-shot eval: held-out MCQs, greedy answers, letter-match scoring.
 Usage: malaymmlu_eval.py --weight sft_dpo [--items 1500]"""
 import sys, json, argparse, re, torch
-sys.path.insert(0, '/home/sani/work/minimind')
+sys.path.insert(0, '/home/sani/malay-llm-lab')
 from transformers import AutoTokenizer
 from model.model_minimind import MiniMindConfig, MiniMindForCausalLM
 
-R = '/home/sani/work/minimind'
+R = '/home/sani/malay-llm-lab'
 ap = argparse.ArgumentParser()
 ap.add_argument('--weight', default='sft_dpo')
 ap.add_argument('--items', type=int, default=1500)

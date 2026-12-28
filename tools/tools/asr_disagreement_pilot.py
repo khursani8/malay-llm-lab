@@ -9,10 +9,10 @@ import requests
 from faster_whisper import WhisperModel
 
 ap = argparse.ArgumentParser()
-ap.add_argument('--zip', default='/home/sani/work/minimind/data/emilia_pilot/filtered-9-0.zip')
+ap.add_argument('--zip', default='/home/sani/malay-llm-lab/data/emilia_pilot/filtered-9-0.zip')
 ap.add_argument('--n', type=int, default=150, help='clips to transcribe')
 ap.add_argument('--top', type=int, default=30, help='top-disagreement clips to stage for review')
-ap.add_argument('--out', default='/home/sani/work/minimind/data/asr_disagreement_review')
+ap.add_argument('--out', default='/home/sani/malay-llm-lab/data/asr_disagreement_review')
 a = ap.parse_args()
 
 QWEN = 'http://127.0.0.1:8301/transcribe'

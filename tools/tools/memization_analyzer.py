@@ -7,11 +7,11 @@ Usage: memorization_analyzer.py --weight <name> --hidden <size> --corpus <path> 
 import sys, json, math, random, re, argparse, torch
 import torch.nn.functional as F
 import numpy as np
-sys.path.insert(0, '/home/sani/work/minimind')
+sys.path.insert(0, '/home/sani/malay-llm-lab')
 from transformers import AutoTokenizer
 from model.model_minimind import MiniMindConfig, MiniMindForCausalLM
 
-R = '/home/sani/work/minimind'
+R = '/home/sani/malay-llm-lab'
 ap = argparse.ArgumentParser()
 ap.add_argument('--weight', required=True)
 ap.add_argument('--hidden', type=int, default=384)

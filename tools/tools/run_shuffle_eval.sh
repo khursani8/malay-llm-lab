@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Q18: shuffle-robustness for Path B + Q17 model. GPU freed after chain done.
 set -u
-R=/home/sani/work/minimind
+R=/home/sani/malay-llm-lab
 LOG=$R/logs/shuffle_eval.log
 PY=$R/.venv/bin/python
 log() { echo "[q18 $(date '+%F %T')] $*" >> "$LOG"; }

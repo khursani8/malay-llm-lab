@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Q21: GRPO (shuffled-verifiable MCQ reward) full run + eval chain.
 set -u
-R=/home/sani/work/minimind
+R=/home/sani/malay-llm-lab
 LOG=$R/logs/q21d_grpo.log
 PY=$R/.venv/bin/python
 log() { echo "[q21d $(date '+%F %T')] $*" >> "$LOG"; }

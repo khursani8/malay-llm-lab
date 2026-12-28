@@ -1,7 +1,7 @@
 #!/bin/bash
 # Morning-after orchestrator: verify finale done -> restart social loop -> run eval suite -> bank artifacts.
 set -u
-R=/home/sani/work/minimind
+R=/home/sani/malay-llm-lab
 LOG=$R/logs/final_pretrain.log
 
 # 1. verify completion

@@ -2,12 +2,12 @@
 perturbations (sigma=0.01) per checkpoint. The user's objective: lowest val
 loss THAT SURVIVES perturbation. Packed-model class for the 4D mask."""
 import sys, json, torch
-sys.path.insert(0, '/home/sani/work/minimind')
+sys.path.insert(0, '/home/sani/malay-llm-lab')
 from transformers import AutoTokenizer
 from model.model_minimind_packed import MiniMindConfig as PCfg, MiniMindForCausalLM as PMCausalLM
 from dataset.packed_dataset import PackedPretrainDataset, packed_collate
 
-R = '/home/sani/work/minimind'
+R = '/home/sani/malay-llm-lab'
 SIGMA, SEEDS = 0.01, 10
 tok = AutoTokenizer.from_pretrained(f'{R}/model_ms')
 ds = PackedPretrainDataset(f'{R}/dataset/ms_holdout_2k.jsonl', tok, max_length=340)

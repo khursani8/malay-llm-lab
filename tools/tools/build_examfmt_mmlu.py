@@ -4,7 +4,7 @@ exactly the pattern the eval scores. Self-checks: eval file == frozen eval_ids,
 train/eval disjoint, keys outside A-D counted. Prints letter-prior baselines."""
 import json, hashlib, collections
 
-R = '/home/sani/work/minimind'
+R = '/home/sani/malay-llm-lab'
 SUFFIX = '\nJawab dengan huruf pilihan sahaja (contoh: A).'
 
 bank = json.load(open('/home/sani/work/MalayMMLU/data/MalayMMLU_0shot.json'))

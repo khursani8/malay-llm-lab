@@ -1,12 +1,12 @@
 """Finale evaluation suite: the Physics-of-LLM live lab + holdout BPB + generation reel.
-Writes everything to /home/sani/work/minimind/logs/finale_eval.txt (append to NOTES after review)."""
+Writes everything to /home/sani/malay-llm-lab/logs/finale_eval.txt (append to NOTES after review)."""
 import sys, math, json, torch
-sys.path.insert(0, '/home/sani/work/minimind')
+sys.path.insert(0, '/home/sani/malay-llm-lab')
 from transformers import AutoTokenizer
 from model.model_minimind import MiniMindConfig, MiniMindForCausalLM  # stock class for generate()
 from model.model_minimind_packed import MiniMindConfig as PCfg, MiniMindForCausalLM as PMCausalLM  # packed class for masked holdout eval
 
-R = '/home/sani/work/minimind'
+R = '/home/sani/malay-llm-lab'
 out = open(f'{R}/logs/finale_eval.txt', 'w')
 def P(*a):
     s = ' '.join(str(x) for x in a); print(s, flush=True); out.write(s + '\n')

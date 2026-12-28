@@ -5,11 +5,11 @@ Models: sft_big (chat interface, has pretrain) vs twin_random (chat interface, N
 Claim under test: sft_big retrieves pretrain-only facts better than twin_random
 => extraction interface over pretrain knowledge (not SFT leakage)."""
 import sys, json, torch
-sys.path.insert(0, '/home/sani/work/minimind')
+sys.path.insert(0, '/home/sani/malay-llm-lab')
 from transformers import AutoTokenizer
 from model.model_minimind import MiniMindConfig, MiniMindForCausalLM
 
-R = '/home/sani/work/minimind'
+R = '/home/sani/malay-llm-lab'
 tok = AutoTokenizer.from_pretrained(f'{R}/model_ms')
 facts = json.load(open(f'{R}/dataset/ms_pretrain_facts.json'))
 

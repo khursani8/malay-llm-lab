@@ -4,11 +4,11 @@ Separates position bias from knowledge: a prior-mimic collapses toward
 Prompt reconstruction is self-checked (unshuffled rebuild must equal the
 original prompt; failures are dropped and counted)."""
 import sys, json, argparse, re, random, collections, torch
-sys.path.insert(0, '/home/sani/work/minimind')
+sys.path.insert(0, '/home/sani/malay-llm-lab')
 from transformers import AutoTokenizer
 from model.model_minimind import MiniMindConfig, MiniMindForCausalLM
 
-R = '/home/sani/work/minimind'
+R = '/home/sani/malay-llm-lab'
 ap = argparse.ArgumentParser()
 ap.add_argument('--weight', required=True)
 ap.add_argument('--items', type=int, default=500)

@@ -6,8 +6,8 @@ from pathlib import Path
 import json, itertools
 
 BASE = Path('/home/sani/work/domain_scavenge/output/revolab-restore/cpt')
-OUT = '/home/sani/work/minimind/dataset/ms_public_mix_1gb.jsonl'
-MC4_SRC = '/home/sani/work/minimind/dataset/ms_mc4_public.jsonl'
+OUT = '/home/sani/malay-llm-lab/dataset/ms_public_mix_1gb.jsonl'
+MC4_SRC = '/home/sani/malay-llm-lab/dataset/ms_mc4_public.jsonl'
 TOTAL = 1_000_000_000
 DOMAIN_SHARE = 0.148
 

@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Q27: Hyperball — iterate calibration until Δθ in gate (0.58-0.78), then full arm.
 set -u
-R=/home/sani/work/minimind
+R=/home/sani/malay-llm-lab
 PY=$R/.venv/bin/python
 log() { echo "[q27 $(date '+%F %T')] $*" >> "$R/logs/q27.log"; }
 COMMON="--tokenizer_path ../model_ms --data_path ../data/q26_corpus.jsonl --hidden_size 768 --num_hidden_layers 8 --epochs 1 --max_seq_len 340 --batch_size 32 --accumulation_steps 8 --log_interval 500 --save_interval 999999 --norm_log_interval 100"
@@ -34,12 +34,12 @@ log "full arm at lr $LR"
 log "VERDICT vs control 1.9480:"
 "$PY" - <<'PYEOF'
 import re
-lines = [l for l in open('/home/sani/work/minimind/logs/q27_hyperball.log') if 'Epoch:' in l]
+lines = [l for l in open('/home/sani/malay-llm-lab/logs/q27_hyperball.log') if 'Epoch:' in l]
 losses = [float(re.search(r'loss: ([\d.]+)', l).group(1)) for l in lines]
 n = max(1, int(len(losses) * 0.1))
 m = sum(losses[-n:]) / n
 print(f"Hyperball mean(last-10%): {m:.4f} over {len(losses)} logs | delta vs AdamW 1.9480: {m - 1.9480:+.4f}")
-ws = [float(re.search(r'‖W‖=([\d.]+)', l).group(1)) for l in open('/home/sani/work/minimind/logs/q27_hyperball.log') if 'NORMLOG' in l and 'error' not in l]
+ws = [float(re.search(r'‖W‖=([\d.]+)', l).group(1)) for l in open('/home/sani/malay-llm-lab/logs/q27_hyperball.log') if 'NORMLOG' in l and 'error' not in l]
 print(f"‖W‖: {ws[0]:.1f} -> {ws[-1]:.1f} ({ws[-1]/ws[0]:.3f}x — flat by construction?)")
 PYEOF
 log "done"

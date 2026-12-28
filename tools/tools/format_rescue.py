@@ -2,10 +2,10 @@
 stratified train slice -> measure letter-compliance before/after on sft_big.
 Style-aligned label applies (same-benchmark train slice)."""
 import sys, json, random, re, torch
-sys.path.insert(0, '/home/sani/work/minimind')
+sys.path.insert(0, '/home/sani/malay-llm-lab')
 from transformers import AutoTokenizer
 
-R = '/home/sani/work/minimind'
+R = '/home/sani/malay-llm-lab'
 random.seed(3)
 tok = AutoTokenizer.from_pretrained(f'{R}/model_ms')
 

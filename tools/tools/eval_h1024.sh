@@ -3,7 +3,7 @@
 # Holdout suite (pathb_eval.py) + MalayMMLU two-metric card (letter + containment).
 # Self-logs to logs/h1024_eval.log. Launched as transient unit h1024-eval.service.
 set -u
-R=/home/sani/work/minimind
+R=/home/sani/malay-llm-lab
 LOG=$R/logs/h1024_eval.log
 PY=$R/.venv/bin/python
 

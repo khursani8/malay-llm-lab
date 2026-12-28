@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 set -u
-R=/home/sani/work/minimind
+R=/home/sani/malay-llm-lab
 cd "$R"
 PY=$R/.venv/bin/python
 "$PY" tools/malaymmlu_eval.py --weight q31_const_sft --tag q31_const_letter >> "$R/logs/q31_contain.log" 2>&1

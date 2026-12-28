@@ -8,7 +8,7 @@ import json, re
 from faster_whisper.vad import get_speech_timestamps, VadOptions
 from faster_whisper.audio import decode_audio
 
-R = '/home/sani/work/minimind/data/asr_disagreement_review'
+R = '/home/sani/malay-llm-lab/data/asr_disagreement_review'
 rows = json.load(open(f'{R}/disagreement_full.json'))
 out = []
 for r in rows:

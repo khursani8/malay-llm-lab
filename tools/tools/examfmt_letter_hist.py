@@ -2,11 +2,11 @@
 Same ask() contract as malaymmlu_eval.py. Distinguishes 'learned the format +
 letter distribution' from 'knows answers': a prior-mimic reproduces the A-skew."""
 import sys, json, argparse, re, collections, torch
-sys.path.insert(0, '/home/sani/work/minimind')
+sys.path.insert(0, '/home/sani/malay-llm-lab')
 from transformers import AutoTokenizer
 from model.model_minimind import MiniMindConfig, MiniMindForCausalLM
 
-R = '/home/sani/work/minimind'
+R = '/home/sani/malay-llm-lab'
 ap = argparse.ArgumentParser()
 ap.add_argument('--weight', default='sft_exam_mmlu')
 ap.add_argument('--items', type=int, default=500)

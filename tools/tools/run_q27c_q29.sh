@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Q27c (real Hyperball) then Q29 (4-arm lr sweep), sequential overnight.
 set -u
-R=/home/sani/work/minimind
+R=/home/sani/malay-llm-lab
 PY=$R/.venv/bin/python
 log() { echo "[chain $(date '+%F %T')] $*" >> "$R/logs/q27c_q29.log"; }
 COMMON="--tokenizer_path ../model_ms --data_path ../data/q26_corpus.jsonl --hidden_size 768 --num_hidden_layers 8 --epochs 1 --max_seq_len 340 --batch_size 32 --accumulation_steps 8 --log_interval 500 --save_interval 999999 --norm_log_interval 100"
@@ -29,7 +29,7 @@ rows = [('q27c_hbreal (REAL Hyperball)', f'{R}/logs/q27c_hbreal.log'),
         ('adam 1e-3', f'{R}/logs/q29_adam_hi.log'),
         ('muon 0.00065', f'{R}/logs/q29_muon_lo.log'),
         ('muon 0.0026', f'{R}/logs/q29_muon_hi.log')]
-R = '/home/sani/work/minimind'
+R = '/home/sani/malay-llm-lab'
 for name, p in rows:
     try:
         m, n = w(p)
@@ -37,7 +37,7 @@ for name, p in rows:
     except Exception as e:
         print(name, 'FAIL', e)
 # port validation: measured dtheta vs theory 9.5e-4*57.3*12.5? no: 100 micro-steps = 12.5 opt steps; theory per opt step = hb_lr rad
-d = [float(re.search(r'Δθ=(-?[\d.]+)', l).group(1)) for l in open('/home/sani/work/minimind/logs/q27c_hbreal.log') if 'NORMLOG' in l and 'error' not in l]
+d = [float(re.search(r'Δθ=(-?[\d.]+)', l).group(1)) for l in open('/home/sani/malay-llm-lab/logs/q27c_hbreal.log') if 'NORMLOG' in l and 'error' not in l]
 d = [x for x in d if x >= 0]
 if d:
     print(f'port check: measured dtheta/100micro late-4 = {sum(d[-4:])/4:.3f} deg; theory = {9.5e-4*57.3*12.5*1:.3f} deg (lr-scaled by schedule at read time)')

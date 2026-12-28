@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 set -u
-R=/home/sani/work/minimind
+R=/home/sani/malay-llm-lab
 LOG=$R/logs/h1024_eval2.log
 PY=$R/.venv/bin/python
 log() { echo "[h1024 $(date '+%F %T')] $*" >> "$LOG"; }

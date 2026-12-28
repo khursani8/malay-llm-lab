@@ -1,7 +1,7 @@
 #!/bin/bash
 # Dropout multi-epoch experiment chain — 3 configs sequential
 set -u
-R=/home/sani/work/minimind
+R=/home/sani/malay-llm-lab
 cd "$R"
 
 "$R/.venv/bin/python" "$R/exp/run.py" --exp 007_dropout_multiepoch --config 001_no_dropout_20ep > "$R/logs/dropout_001.log" 2>&1

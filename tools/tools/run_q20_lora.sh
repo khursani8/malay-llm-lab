@@ -4,7 +4,7 @@
 # Flow: train_lora -> merge adapters into a full checkpoint -> reuse the
 # standard eval scripts (fixed letter + 3-seed shuffle).
 set -u
-R=/home/sani/work/minimind
+R=/home/sani/malay-llm-lab
 LOG=$R/logs/q20_lora.log
 PY=$R/.venv/bin/python
 log() { echo "[q20 $(date '+%F %T')] $*" >> "$LOG"; }
@@ -27,16 +27,16 @@ cd "$R/trainer"
 log "merging adapters into a full checkpoint"
 cd "$R" && "$PY" - <<'EOF'
 import sys, torch
-sys.path.insert(0, '/home/sani/work/minimind')
+sys.path.insert(0, '/home/sani/malay-llm-lab')
 from transformers import AutoTokenizer
 from model.model_minimind import MiniMindConfig, MiniMindForCausalLM
 from model.model_lora import apply_lora
 
-tok = AutoTokenizer.from_pretrained('/home/sani/work/minimind/model_ms')
+tok = AutoTokenizer.from_pretrained('/home/sani/malay-llm-lab/model_ms')
 m = MiniMindForCausalLM(MiniMindConfig(vocab_size=len(tok)))
-m.load_state_dict(torch.load('/home/sani/work/minimind/out/malay_model_768.pth', map_location='cpu'))
+m.load_state_dict(torch.load('/home/sani/malay-llm-lab/out/malay_model_768.pth', map_location='cpu'))
 apply_lora(m, rank=16)
-sd = torch.load('/home/sani/work/minimind/out/q20_exam_pathb_768.pth', map_location='cpu')
+sd = torch.load('/home/sani/malay-llm-lab/out/q20_exam_pathb_768.pth', map_location='cpu')
 lora_keys = {k: v for k, v in sd.items() if '.lora.' in k}
 print('adapter tensors:', len(lora_keys))
 missing, unexpected = m.load_state_dict(sd, strict=False)
@@ -52,7 +52,7 @@ for name, mod in m.named_modules():
 print('folded layers:', folded)
 torch.save({k: v.half().cpu() for k, v in m.state_dict().items()
             if '.lora.' not in k and 'lora' not in k.split('.')[-1][:4]},
-           '/home/sani/work/minimind/out/sft_exam_pathb_lora_768.pth')
+           '/home/sani/malay-llm-lab/out/sft_exam_pathb_lora_768.pth')
 print('merged saved -> out/sft_exam_pathb_lora_768.pth')
 EOF
 [ $? -ne 0 ] && { log "ABORT: merge failed"; exit 1; }

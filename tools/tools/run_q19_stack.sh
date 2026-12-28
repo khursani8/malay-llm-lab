@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Q19: exam-format SFT on Path B base + fixed/shuffled evals + verdict.
 set -u
-R=/home/sani/work/minimind
+R=/home/sani/malay-llm-lab
 LOG=$R/logs/q19_stack.log
 PY=$R/.venv/bin/python
 log() { echo "[q19 $(date '+%F %T')] $*" >> "$LOG"; }

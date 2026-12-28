@@ -1,7 +1,7 @@
 #!/bin/bash
 # HYBRID SWITCHOVER: pull Colab checkpoint → start local 3090 with resume
 set -u
-R=/home/sani/work/minimind
+R=/home/sani/malay-llm-lab
 echo "=== pulling checkpoint from Colab ===" >> $R/logs/scaleup_h512.log
 rsync -az --timeout=120 colab-minimind:/content/minimind/checkpoints/001_h512_resume.pth \
       $R/checkpoints/ 2>>$R/logs/scaleup_h512.log && \

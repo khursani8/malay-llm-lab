@@ -1,7 +1,7 @@
 #!/bin/bash
 # DEC 2 MORNING CHAIN: h512 eval -> lrnorm x3 -> format-rescue. Self-gating on h512 completion.
 set -u
-R=/home/sani/work/minimind
+R=/home/sani/malay-llm-lab
 LOG=$R/logs/scaleup_h512.log
 PY=$R/.venv/bin/python
 

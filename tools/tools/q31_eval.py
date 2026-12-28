@@ -3,13 +3,13 @@ post-SFT transfer battery (knowledge: MMLU containment + holdout ppl;
 behavior: generation repetition + EOS length — the paper's HumanEval+
 first-block trick adapted)."""
 import sys, json, math, re, torch
-sys.path.insert(0, '/home/sani/work/minimind')
+sys.path.insert(0, '/home/sani/malay-llm-lab')
 from transformers import AutoTokenizer
 from model.model_minimind import MiniMindConfig, MiniMindForCausalLM
 from model.model_minimind_packed import MiniMindConfig as PCfg, MiniMindForCausalLM as PMCausalLM  # holdout needs the packed class (4D mask)
 from dataset.packed_dataset import PackedPretrainDataset, packed_collate
 
-R = '/home/sani/work/minimind'
+R = '/home/sani/malay-llm-lab'
 tok = AutoTokenizer.from_pretrained(f'{R}/model_ms')
 
 def load(weight):

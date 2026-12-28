@@ -3,11 +3,11 @@
 memorizes LESS per-param at equal training (routing splits capacity); if MoE >=
 dense, the width-stores law needs a routing amendment."""
 import sys, json, random, re, torch
-sys.path.insert(0, '/home/sani/work/minimind')
+sys.path.insert(0, '/home/sani/malay-llm-lab')
 from transformers import AutoTokenizer
 from model.model_minimind import MiniMindConfig, MiniMindForCausalLM
 
-R = '/home/sani/work/minimind'
+R = '/home/sani/malay-llm-lab'
 tok = AutoTokenizer.from_pretrained(f'{R}/model_ms')
 
 all_texts = [json.loads(l)['text'] for i, l in enumerate(open(f'{R}/data/pretraining_small.v1.jsonl')) if i < 500]

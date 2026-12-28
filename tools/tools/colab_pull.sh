@@ -2,7 +2,7 @@
 # PULL a run's outputs from the Colab VM + mirror the resume checkpoint (survival).
 # Usage: colab_pull.sh <exp> <config> [--ckpt-only]
 set -euo pipefail
-R=/home/sani/work/minimind
+R=/home/sani/malay-llm-lab
 HOST=colab-minimind
 EXP=$1; CFG=$2
 MODE=${3:-full}

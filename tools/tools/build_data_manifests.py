@@ -2,7 +2,7 @@
 import hashlib, json, os, shutil, yaml
 from pathlib import Path
 
-R = Path('/home/sani/work/minimind')
+R = Path('/home/sani/malay-llm-lab')
 D = R / 'data'
 D.mkdir(exist_ok=True)
 

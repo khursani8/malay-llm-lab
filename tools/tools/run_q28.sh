@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Q28: both optimizer-swap arms, sequential. muon->adam then adam->muon.
 set -u
-R=/home/sani/work/minimind
+R=/home/sani/malay-llm-lab
 PY=$R/.venv/bin/python
 log() { echo "[q28 $(date '+%F %T')] $*" >> "$R/logs/q28.log"; }
 COMMON="--tokenizer_path ../model_ms --data_path ../data/q26_corpus.jsonl --hidden_size 768 --num_hidden_layers 8 --epochs 1 --max_seq_len 340 --batch_size 32 --accumulation_steps 8 --learning_rate 5e-4 --muon_lr 0.0013 --log_interval 500 --save_interval 999999 --norm_log_interval 100 --swap_at 14909"
@@ -15,11 +15,11 @@ log "VERDICT (control AdamW 1.9480; muon-then-adam gate: <1.90 win / 1.90-1.96 a
 import re
 for arm in ['muon_first', 'adam_first']:
     try:
-        lines = [l for l in open(f'/home/sani/work/minimind/logs/q28_{arm}.log') if 'Epoch:' in l]
+        lines = [l for l in open(f'/home/sani/malay-llm-lab/logs/q28_{arm}.log') if 'Epoch:' in l]
         losses = [float(re.search(r'loss: ([\d.]+)', l).group(1)) for l in lines]
         n = max(1, int(len(losses) * 0.1))
         print(f'{arm}: mean(last-10%) {sum(losses[-n:])/n:.4f} over {len(losses)} logs | delta vs 1.9480: {sum(losses[-n:])/n - 1.9480:+.4f}')
-        swaps = [l.strip() for l in open(f'/home/sani/work/minimind/logs/q28_{arm}.log') if 'SWAP' in l]
+        swaps = [l.strip() for l in open(f'/home/sani/malay-llm-lab/logs/q28_{arm}.log') if 'SWAP' in l]
         print(' ', swaps[:1])
     except Exception as e:
         print(arm, 'PARSE FAIL', e)

@@ -9,7 +9,7 @@ from matplotlib.patches import FancyBboxPatch
 from scipy.stats import spearmanr, linregress
 from pathlib import Path
 
-R = '/home/sani/work/minimind'
+R = '/home/sani/malay-llm-lab'
 data = json.load(open(f'{R}/results/evals/scaling_law_data.json'))
 
 # Separate by model size and dropout

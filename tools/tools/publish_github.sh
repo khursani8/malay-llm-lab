@@ -2,7 +2,7 @@
 # Publish the PUBLIC-facing tutorial files to github.com/khursani8/minimind-ms.
 # One command after any notebook/runnable update. Never pushes private data.
 set -euo pipefail
-R=/home/sani/work/minimind
+R=/home/sani/malay-llm-lab
 PUB=/tmp/mm_publish
 
 rm -rf "$PUB" && mkdir -p "$PUB/colab" "$PUB/runnable"

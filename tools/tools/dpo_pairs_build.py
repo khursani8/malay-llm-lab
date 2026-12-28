@@ -3,11 +3,11 @@ Sample N answers per question from a given model, facts-judge scores them
 (substring match on expected facts), chosen=best, rejected=worst.
 Only keep questions with a real contrast (a hit AND a miss among samples)."""
 import sys, json, argparse, torch
-sys.path.insert(0, '/home/sani/work/minimind')
+sys.path.insert(0, '/home/sani/malay-llm-lab')
 from transformers import AutoTokenizer
 from model.model_minimind import MiniMindConfig, MiniMindForCausalLM
 
-R = '/home/sani/work/minimind'
+R = '/home/sani/malay-llm-lab'
 ap = argparse.ArgumentParser()
 ap.add_argument('--weight', default='sft_big')
 ap.add_argument('--out', default=f'{R}/dataset/ms_dpo_pairs.jsonl')

@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Q26: Muon vs AdamW, matched angular lr, both arms fresh on q26_corpus.
 set -u
-R=/home/sani/work/minimind
+R=/home/sani/malay-llm-lab
 PY=$R/.venv/bin/python
 log() { echo "[q26 $(date '+%F %T')] $*" >> "$R/logs/q26.log"; }
 COMMON="--tokenizer_path ../model_ms --data_path ../data/q26_corpus.jsonl --hidden_size 768 --num_hidden_layers 8 --epochs 1 --max_seq_len 340 --batch_size 32 --accumulation_steps 8 --learning_rate 5e-4 --log_interval 500 --save_interval 999999 --norm_log_interval 100"

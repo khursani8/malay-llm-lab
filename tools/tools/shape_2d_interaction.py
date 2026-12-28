@@ -3,11 +3,11 @@ Reveals the functional form: separable vs interactive, phase boundaries, isophot
 import sys, json, random, re, time, math, torch
 import torch.nn.functional as F
 import numpy as np
-sys.path.insert(0, '/home/sani/work/minimind')
+sys.path.insert(0, '/home/sani/malay-llm-lab')
 from transformers import AutoTokenizer
 from model.model_minimind import MiniMindConfig, MiniMindForCausalLM
 
-R = '/home/sani/work/minimind'
+R = '/home/sani/malay-llm-lab'
 W = '/home/sani/work/out'
 tok = AutoTokenizer.from_pretrained(f'{R}/model_ms')
 

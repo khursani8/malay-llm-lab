@@ -1,12 +1,12 @@
 """Generic model eval: holdout loss + facts battery + embedding telescope.
 Usage: model_eval.py --weight 001_h512 --tag h512   → results/evals/*"""
 import sys, json, math, torch, argparse
-sys.path.insert(0, '/home/sani/work/minimind')
+sys.path.insert(0, '/home/sani/malay-llm-lab')
 from transformers import AutoTokenizer
 from model.model_minimind_packed import MiniMindConfig, MiniMindForCausalLM
 from dataset.packed_dataset import PackedPretrainDataset, packed_collate
 
-R = '/home/sani/work/minimind'
+R = '/home/sani/malay-llm-lab'
 ap = argparse.ArgumentParser()
 ap.add_argument('--weight', required=True)   # name in out/ (without _512.pth)
 ap.add_argument('--tag', required=True)

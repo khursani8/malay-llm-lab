@@ -12,7 +12,7 @@ YEAR = re.compile(r'\b(1[89]\d\d|20[01]\d)\b')
 # load ALL sft-side text for absence checking
 sft_text = ''
 for f in ['ms_sft_big.jsonl', 'ms_sft.jsonl', 'ms_dpo_pairs.jsonl']:
-    sft_text += open(f'/home/sani/work/minimind/dataset/{f}', encoding='utf-8').read().lower()
+    sft_text += open(f'/home/sani/malay-llm-lab/dataset/{f}', encoding='utf-8').read().lower()
 print(f"sft-side text loaded: {len(sft_text)/1e6:.0f}M chars", flush=True)
 
 facts, seen = [], set()
@@ -51,7 +51,7 @@ for dom in DOMAINS:
 random.seed(0)
 random.shuffle(facts)
 facts = facts[:40]
-json.dump(facts, open('/home/sani/work/minimind/dataset/ms_pretrain_facts.json', 'w'), ensure_ascii=False, indent=1)
+json.dump(facts, open('/home/sani/malay-llm-lab/dataset/ms_pretrain_facts.json', 'w'), ensure_ascii=False, indent=1)
 print(f"TOTAL: {len(facts)} pretrain-only facts -> dataset/ms_pretrain_facts.json")
 for f in facts[:5]:
     print(f"  [{f['domain']}] ...{f['prefix'][-80:]} ____ ({f['year']})")

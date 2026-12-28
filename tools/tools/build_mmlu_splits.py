@@ -25,7 +25,7 @@ train_ids = {x['id'] for x in train_slice}; eval_ids = {x['id'] for x in eval_se
 assert not (train_ids & eval_ids), "OVERLAP!"
 
 json.dump({'train_ids': sorted(train_ids), 'eval_ids': sorted(eval_ids)},
-          open('/home/sani/work/minimind/dataset/mmlu_split.json', 'w'))
+          open('/home/sani/malay-llm-lab/dataset/mmlu_split.json', 'w'))
 
 def dist(items):
     return dict(collections.Counter(x['category'] for x in items).most_common(6))

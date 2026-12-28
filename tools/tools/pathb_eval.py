@@ -3,7 +3,7 @@ Sections: generation reel, induction-head demo, format illusion, holdout loss+BP
 embedding telescope. Output: logs/pathb_eval.txt (v1 reference numbers inlined for
 the comparison paragraph). Run AFTER training completes: out/{weight}_768.pth final save."""
 import sys, math, json, argparse, torch
-sys.path.insert(0, '/home/sani/work/minimind')
+sys.path.insert(0, '/home/sani/malay-llm-lab')
 from transformers import AutoTokenizer
 from model.model_minimind import MiniMindConfig, MiniMindForCausalLM  # stock class for generate()
 from model.model_minimind_packed import MiniMindConfig as PCfg, MiniMindForCausalLM as PMCausalLM  # packed class for masked holdout eval
@@ -12,7 +12,7 @@ ap = argparse.ArgumentParser()
 ap.add_argument('--weight', default='malay_model', help='name in out/ (without _768.pth)')
 a = ap.parse_args()
 
-R = '/home/sani/work/minimind'
+R = '/home/sani/malay-llm-lab'
 W = f'{R}/out/{a.weight}_768.pth'
 out = open(f'{R}/logs/pathb_eval.txt', 'w')
 def P(*x):

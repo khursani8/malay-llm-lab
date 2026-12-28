@@ -4,7 +4,7 @@
 # (GPU contention guard), then trains, then evals, then writes the verdict.
 # Self-logs to logs/examfmt_transfer.log. Launched as transient unit examfmt-sft.service.
 set -u
-R=/home/sani/work/minimind
+R=/home/sani/malay-llm-lab
 LOG=$R/logs/examfmt_transfer.log
 PY=$R/.venv/bin/python
 

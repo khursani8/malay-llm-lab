@@ -1,11 +1,11 @@
 """Facts-probe battery: 20 scored questions across base / SFT-small / SFT-big.
 Scoring: does the expected fact appear in the answer? (substring match, case-insensitive)"""
 import sys, json, torch
-sys.path.insert(0, '/home/sani/work/minimind')
+sys.path.insert(0, '/home/sani/malay-llm-lab')
 from transformers import AutoTokenizer
 from model.model_minimind import MiniMindConfig, MiniMindForCausalLM
 
-R = '/home/sani/work/minimind'
+R = '/home/sani/malay-llm-lab'
 tok = AutoTokenizer.from_pretrained(f'{R}/model_ms')
 
 def load(weight):

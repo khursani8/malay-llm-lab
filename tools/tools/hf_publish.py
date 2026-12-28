@@ -25,10 +25,10 @@ Google Colab* (minimind-style pipeline).
 """
 api.upload_file(path_or_fileobj=card.encode(), path_in_repo='README.md', repo_id=DS, repo_type='dataset')
 print('card up', flush=True)
-api.upload_file(path_or_fileobj='/home/sani/work/minimind/dataset/ms_mc4_public.jsonl',
+api.upload_file(path_or_fileobj='/home/sani/malay-llm-lab/dataset/ms_mc4_public.jsonl',
                 path_in_repo='mc4_ms_1gb.jsonl', repo_id=DS, repo_type='dataset')
 print('dataset up', flush=True)
 
 create_repo(TOK, repo_type='model', exist_ok=True, private=False)
-api.upload_folder(folder_path='/home/sani/work/minimind/model_ms', repo_id=TOK, repo_type='model')
+api.upload_folder(folder_path='/home/sani/malay-llm-lab/model_ms', repo_id=TOK, repo_type='model')
 print('tokenizer up', flush=True)

@@ -2,10 +2,10 @@
 # PUSH a run's inputs to the Colab VM: code + pinned data + lineage weights.
 # Usage: colab_push.sh <exp> <config>   (reads exp/<exp>/configs/<config>.yaml)
 set -euo pipefail
-R=/home/sani/work/minimind
+R=/home/sani/malay-llm-lab
 HOST=colab-minimind
 EXP=$1; CFG=$2
-PY=/home/sani/work/minimind/.venv/bin/python
+PY=/home/sani/malay-llm-lab/.venv/bin/python
 
 # resolve data pin + lineage from the config
 read -r DATA_VER LINEAGE_W <<< "$($PY -c "

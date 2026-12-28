@@ -1,7 +1,7 @@
 #!/bin/bash
 # Q15 verdict orchestrator — LOCAL mode (resumed run finishes locally after Colab session died)
 set -u
-R=/home/sani/work/minimind
+R=/home/sani/malay-llm-lab
 LOG=$R/logs/sft_big_local.log
 
 DONE=$(grep -c "7795/7795" $LOG 2>/dev/null || echo 0)

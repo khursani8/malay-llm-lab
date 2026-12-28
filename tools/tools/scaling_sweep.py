@@ -3,11 +3,11 @@ Runs automatically — each model takes ~2-5 min at 18M scale."""
 import sys, json, random, re, time, os, math, torch
 import torch.nn.functional as F
 import numpy as np
-sys.path.insert(0, '/home/sani/work/minimind')
+sys.path.insert(0, '/home/sani/malay-llm-lab')
 from transformers import AutoTokenizer
 from model.model_minimind import MiniMindConfig, MiniMindForCausalLM
 
-R = '/home/sani/work/minimind'
+R = '/home/sani/malay-llm-lab'
 tok = AutoTokenizer.from_pretrained(f'{R}/model_ms')
 
 # Pre-tokenize all available texts

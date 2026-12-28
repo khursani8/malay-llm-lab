@@ -3,7 +3,7 @@ permutations (2 seeds per item -> position-invariant reward). Schema:
 {"conversations":[{"role":"user","content": prompt}], "gold": "B"}"""
 import json, random, collections
 
-R = '/home/sani/work/minimind'
+R = '/home/sani/malay-llm-lab'
 SUFFIX = "\nJelaskan dalam satu ayat, kemudian tulis huruf jawapan sahaja pada baris akhir."
 
 bank = json.load(open('/home/sani/work/MalayMMLU/data/MalayMMLU_0shot.json'))

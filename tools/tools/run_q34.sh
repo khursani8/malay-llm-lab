@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Q34 basin-lever card: wd sweep + dropout sweep on constant-AdamW@1e-3, then merge + robust re-score.
 set -u
-R=/home/sani/work/minimind
+R=/home/sani/malay-llm-lab
 PY=$R/.venv/bin/python
 log() { echo "[q34 $(date '+%F %T')] $*" >> "$R/logs/q34.log"; }
 C="--tokenizer_path ../model_ms --data_path ../data/q26_corpus.jsonl --hidden_size 768 --num_hidden_layers 8 --epochs 1 --max_seq_len 340 --batch_size 32 --accumulation_steps 8 --learning_rate 1e-3 --constant_lr 1 --log_interval 500 --save_interval 999999 --norm_log_interval 100"
@@ -14,7 +14,7 @@ log "arm 5/5 dropout 0.2"; "$PY" train_pretrain_packed_constlr.py $C --weight_de
 log "merge arm: weighted-avg q31_const checkpoints"
 cd "$R" && "$PY" - <<'PYEOF' > "$R/logs/q34_merge.log" 2>&1
 import torch, glob
-ckpts = sorted(glob.glob('/home/sani/work/minimind/out/q31_const_768_*.pth'), key=lambda p: int(p.rsplit('_', 1)[1].split('.')[0]))
+ckpts = sorted(glob.glob('/home/sani/malay-llm-lab/out/q31_const_768_*.pth'), key=lambda p: int(p.rsplit('_', 1)[1].split('.')[0]))
 n = len(ckpts)
 w = [(i + 1) / (n * (n + 1) / 2) for i in range(n)]  # newer = heavier (paper's scheme)
 acc = None
@@ -23,7 +23,7 @@ for c, wi in zip(ckpts, w):
     if acc is None: acc = {k: v.float() * wi for k, v in sd.items()}
     else:
         for k in acc: acc[k] += sd[k].float() * wi
-torch.save({k: v.half() for k, v in acc.items()}, '/home/sani/work/minimind/out/q34_merge_768.pth')
+torch.save({k: v.half() for k, v in acc.items()}, '/home/sani/malay-llm-lab/out/q34_merge_768.pth')
 print(f'merged {n} checkpoints (weights {w[0]:.3f}..{w[-1]:.3f}) -> out/q34_merge_768.pth')
 PYEOF
 log "robust re-score of all new arms + refs"

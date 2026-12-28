@@ -1,7 +1,7 @@
 #!/bin/bash
 # MalayMMLU eval battery — absolute paths everywhere (systemd-safe)
 set -u
-R=/home/sani/work/minimind
+R=/home/sani/malay-llm-lab
 cd "$R"
 LOG="$R/logs/mmlu_run2.log"
 for W in sft_dpo sft_big pretrain_ms_final; do

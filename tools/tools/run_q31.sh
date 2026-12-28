@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Q31: constant-vs-cosine pretrain -> identical SFT -> transfer evals.
 set -u
-R=/home/sani/work/minimind
+R=/home/sani/malay-llm-lab
 PY=$R/.venv/bin/python
 log() { echo "[q31 $(date '+%F %T')] $*" >> "$R/logs/q31.log"; }
 while [ "$(systemctl --user is-active q30-card.service 2>/dev/null)" = "active" ]; do sleep 120; done

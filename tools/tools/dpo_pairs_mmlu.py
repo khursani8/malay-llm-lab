@@ -3,11 +3,11 @@ For each MCQ: sample 4 answers from the policy model (batched), judge each by
 whether the correct answer text appears, chosen=correct sample, rejected=incorrect.
 Train/eval split discipline: uses the FIRST 3000 items; eval uses later items."""
 import sys, json, random, torch
-sys.path.insert(0, '/home/sani/work/minimind')
+sys.path.insert(0, '/home/sani/malay-llm-lab')
 from transformers import AutoTokenizer
 from model.model_minimind import MiniMindConfig, MiniMindForCausalLM
 
-R = '/home/sani/work/minimind'
+R = '/home/sani/malay-llm-lab'
 random.seed(0)
 mmlu = json.load(open('/home/sani/work/MalayMMLU/data/MalayMMLU_0shot.json'))
 split = json.load(open(f'{R}/dataset/mmlu_split.json'))            # FROZEN stratified split

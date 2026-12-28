@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Q30: Hyperball lr sweep + winner bracketing, 4 sequential arms.
 set -u
-R=/home/sani/work/minimind
+R=/home/sani/malay-llm-lab
 PY=$R/.venv/bin/python
 log() { echo "[q30 $(date '+%F %T')] $*" >> "$R/logs/q30.log"; }
 COMMON="--tokenizer_path ../model_ms --data_path ../data/q26_corpus.jsonl --hidden_size 768 --num_hidden_layers 8 --epochs 1 --max_seq_len 340 --batch_size 32 --accumulation_steps 8 --learning_rate 5e-4 --log_interval 500 --save_interval 999999 --norm_log_interval 100"
@@ -20,7 +20,7 @@ import re
 for name, f in [('HB 1.9e-3', 'q30_hb2x.log'), ('HB 3.8e-3', 'q30_hb4x.log'),
                 ('Muon 0.0052', 'q30_muon4x.log'), ('AdamW 2e-3', 'q30_adam4x.log')]:
     try:
-        lines = [l for l in open(f'/home/sani/work/minimind/logs/{f}') if 'Epoch:' in l]
+        lines = [l for l in open(f'/home/sani/malay-llm-lab/logs/{f}') if 'Epoch:' in l]
         ls = [float(re.search(r'loss: ([\d.]+)', l).group(1)) for l in lines]
         n = max(1, int(len(ls)*0.1))
         print(f'{name}: {sum(ls[-n:])/n:.4f} ({len(ls)} logs) | vs 1.9139: {sum(ls[-n:])/n-1.9139:+.4f} | vs 1.9480: {sum(ls[-n:])/n-1.9480:+.4f}')

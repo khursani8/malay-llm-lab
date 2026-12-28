@@ -1,7 +1,7 @@
 #!/bin/bash
 # RESEARCH CHAIN: 3 experiments sequential — lrnorm constant-lr, format rescue, h1024
 set -u
-R=/home/sani/work/minimind
+R=/home/sani/malay-llm-lab
 W=/home/sani/work/out
 PY=$R/.venv/bin/python
 export PYTHONUNBUFFERED=1
@@ -15,12 +15,12 @@ echo "Start: $(date)" >> $LOG
 $PY - >> $R/logs/lrnorm_004.log 2>&1 <<'PYEOF'
 import sys, json, random, time, math, torch
 import torch.nn.functional as F
-sys.path.insert(0, '/home/sani/work/minimind')
+sys.path.insert(0, '/home/sani/malay-llm-lab')
 from transformers import AutoTokenizer
 from model.model_minimind import MiniMindConfig, MiniMindForCausalLM
 from dataset.packed_dataset import PackedPretrainDataset, packed_collate
 
-R = '/home/sani/work/minimind'
+R = '/home/sani/malay-llm-lab'
 tok = AutoTokenizer.from_pretrained(f'{R}/model_ms')
 ds = PackedPretrainDataset(f'{R}/data/pretraining.v2.jsonl', tok, max_length=340)
 print(f"Dataset: {len(ds):,} windows from pretraining.v2")
@@ -92,7 +92,7 @@ random.seed(3)
 
 # Load MMLU train slice for exam-format data
 mmlu = json.load(open('/home/sani/work/MalayMMLU/data/MalayMMLU_0shot.json'))
-split = json.load(open('/home/sani/work/minimind/data/mmlu_split.v1.json'))
+split = json.load(open('/home/sani/malay-llm-lab/data/mmlu_split.v1.json'))
 train_ids = set(split['train_ids'])
 items = [x for x in mmlu if x['id'] in train_ids]
 random.shuffle(items)
@@ -109,7 +109,7 @@ for it in items[:1500]:
         {'role': 'assistant', 'content': letter}
     ]})
 
-with open('/home/sani/work/minimind/data/sft_exam_v2.v1.jsonl', 'w') as f:
+with open('/home/sani/malay-llm-lab/data/sft_exam_v2.v1.jsonl', 'w') as f:
     for r in rows:
         f.write(json.dumps(r, ensure_ascii=False) + '\n')
 print(f"Exam-format SFT: {len(rows)} rows")
@@ -118,11 +118,11 @@ PYEOF
 # 2b: SFT the 005 model on exam-format data, then test MCQ
 $PY - >> $R/logs/format_rescue_v2.log 2>&1 <<'PYEOF'
 import sys, json, random, re, subprocess, torch
-sys.path.insert(0, '/home/sani/work/minimind')
+sys.path.insert(0, '/home/sani/malay-llm-lab')
 from transformers import AutoTokenizer
 from model.model_minimind import MiniMindConfig, MiniMindForCausalLM
 
-R = '/home/sani/work/minimind'
+R = '/home/sani/malay-llm-lab'
 W = '/home/sani/work/out'
 tok = AutoTokenizer.from_pretrained(f'{R}/model_ms')
 
@@ -205,11 +205,11 @@ echo "=== 3/3: H1024 SCALE LADDER COMPLETION ===" >> $LOG
 # 3: Resume h1024 from checkpoint, complete 100 epochs
 $PY - >> $R/logs/h1024_completion.log 2>&1 <<'PYEOF'
 import sys, json, random, time, torch
-sys.path.insert(0, '/home/sani/work/minimind')
+sys.path.insert(0, '/home/sani/malay-llm-lab')
 from transformers import AutoTokenizer
 from model.model_minimind import MiniMindConfig, MiniMindForCausalLM
 
-R = '/home/sani/work/minimind'
+R = '/home/sani/malay-llm-lab'
 tok = AutoTokenizer.from_pretrained(f'{R}/model_ms')
 print("Loading packed dataset (3GB cache, takes a few minutes)...", flush=True)
 

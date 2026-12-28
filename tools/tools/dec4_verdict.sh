@@ -1,13 +1,13 @@
 #!/bin/bash
 # DEC 4: h1024 eval + ladder table assembly + Q14 verdict vs predictions
 set -u
-R=/home/sani/work/minimind
+R=/home/sani/malay-llm-lab
 cd $R && .venv/bin/python tools/model_eval.py --weight 002_h1024 --tag h1024 --hidden 1024 >> $R/logs/dec4_verdict.log 2>&1
 .venv/bin/python - >> $R/logs/dec4_verdict.log 2>&1 <<'PY'
 import json
 pts = []
 for tag in ['h512', 'h1024']:
-    try: pts.append(json.load(open(f'/home/sani/work/minimind/results/evals/scale_{tag}.json')))
+    try: pts.append(json.load(open(f'/home/sani/malay-llm-lab/results/evals/scale_{tag}.json')))
     except: pass
 print("LADDER (holdout-proxy loss, 64-batch):")
 print(f"  h512  (31M):  {pts[0]['holdout_proxy']:.4f}" if pts else "  h512 missing")

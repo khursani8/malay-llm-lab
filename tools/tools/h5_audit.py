@@ -1,10 +1,10 @@
 """H5: audit the 15.73% containment anomaly — 25 sampled replies, strict
 re-scoring, printed for judgment."""
 import sys, json, re, torch
-sys.path.insert(0, '/home/sani/work/minimind')
+sys.path.insert(0, '/home/sani/malay-llm-lab')
 from transformers import AutoTokenizer
 from model.model_minimind import MiniMindConfig, MiniMindForCausalLM
-R = '/home/sani/work/minimind'
+R = '/home/sani/malay-llm-lab'
 items = json.load(open(f'{R}/data/mmlu_eval.v1.json'))[:25]
 tok = AutoTokenizer.from_pretrained(f'{R}/model_ms')
 m = MiniMindForCausalLM(MiniMindConfig(vocab_size=len(tok)))

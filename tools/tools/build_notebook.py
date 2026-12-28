@@ -1,8 +1,8 @@
 """Build the self-contained Colab notebook by embedding the CURRENT working code files.
-Output: /home/sani/work/minimind/colab/minimind_ms_colab.ipynb"""
+Output: /home/sani/malay-llm-lab/colab/minimind_ms_colab.ipynb"""
 import json, pathlib
 
-R = pathlib.Path('/home/sani/work/minimind')
+R = pathlib.Path('/home/sani/malay-llm-lab')
 OUT = R / 'colab' / 'minimind_ms_colab.ipynb'
 OUT.parent.mkdir(exist_ok=True)
 

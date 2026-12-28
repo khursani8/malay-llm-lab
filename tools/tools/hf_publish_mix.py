@@ -33,7 +33,7 @@ Tutorial notebook ships with the author's from-scratch BM LLM series.
 """
 api.upload_file(path_or_fileobj=card.encode(), path_in_repo='README.md', repo_id=DS, repo_type='dataset')
 print('card up', flush=True)
-api.upload_file(path_or_fileobj='/home/sani/work/minimind/dataset/ms_public_mix_1gb.jsonl',
+api.upload_file(path_or_fileobj='/home/sani/malay-llm-lab/dataset/ms_public_mix_1gb.jsonl',
                 path_in_repo='malay_corpus_1gb.jsonl', repo_id=DS, repo_type='dataset')
 print('mixed dataset up', flush=True)
 
