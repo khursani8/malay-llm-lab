@@ -1,0 +1,25 @@
+exp: 007_dropout_multiepoch
+config: 004_dropout01_100ep
+desc: 100 EPOCHS with dropout — Allen-Zhu exposure threshold, user-specified
+date: '2026-12-02'
+trainer: trainer/train_pretrain_packed_instr.py
+data: pretraining_small@v1
+seed: 42
+model:
+  hidden_size: 384
+  num_hidden_layers: 8
+  vocab_size: 8192
+  dropout: 0.1
+params:
+  epochs: 100
+  batch_size: 32
+  accumulation_steps: 8
+  learning_rate: 0.0005
+  max_seq_len: 340
+  dtype: bfloat16
+  save_interval: 5000
+  log_interval: 500
+  norm_log_interval: 100
+  weight_decay: 0.01
+lineage: from scratch
+data_hash_ref: data/manifest.json

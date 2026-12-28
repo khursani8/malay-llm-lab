@@ -1,0 +1,211 @@
+
+[healthcare] ... devices must be registered as stipulated under the Medical Device Act ____  (gold 2012)
+  sft_big      ✗ 'Ayat: Ahli Jawatankuasa Eksekutif M'
+  twin_random  ✗ '\n\n\n\n\n\n\n\n\n\n'
+  base         ✗ ' 1983.\n\n[10]'
+
+[islamic] ...y and Utilization Accounts Selected Agricultural Commodities, Malaysia ____  (gold 2017)
+  sft_big      ✗ 'Ayat: Ahli Jawatankuasa Eksekutif M'
+  twin_random  ✗ '-f.<|im_end|>'
+  base         ✗ '\n\nLaporan Jabatan Kerajaan Sup'
+
+[wikipedia] ...Boboy  ialah sebuah kumpulan muzik popular Malaysia pada tahun ____  (gold 2000)
+  sft_big      ✗ 'Ayat: Ahli Jawatankuasa Eksekutif M'
+  twin_random  ✗ ' dan dan dan dan dan dan dan dan dan dan'
+  base         ✗ ' 1980-an. Kumpulan ini telah'
+
+[news] ...esyuarat Majlis Penasihat Shariah Bank Negara Malaysia sepanjang tahun ____  (gold 2011)
+  sft_big      ✗ 'Ayat: Rejimen Askar Melayu'
+  twin_random  ✗ ' dan dan dan dan dan dan dan dan dan dan'
+  base         ✗ ' 2006.\n\nMesyuarat'
+
+[textbooks-kpm] ...ns that started in the past and continue up to I’ve had this car since ____  (gold 2001)
+  sft_big      ✗ 'Ayat: Rejimen Askar Melayu'
+  twin_random  ✗ '\n\n-f boleh dan dan dan dan dan'
+  base         ✗ ' the time of the past. The'
+
+[healthcare] ...About Medical Journal of Malaysia Published since ____  (gold 1890)
+  sft_big      ✗ 'Ayat: Ahli Jawatankuasa Eksekutif M'
+  twin_random  ✗ ' dan dan dan dan dan dan dan dan dan dan'
+  base         ✗ ' 1993\n\nMedical J'
+
+[news] ...s on payment and settlement systems in the CPSS countries  Figures for ____  (gold 2009)
+  sft_big      ✗ 'Kata kerja "menyertai" dalam'
+  twin_random  ✗ '\n-f, dan dan dan dan dan dan'
+  base         ✗ ' the year ending March of the following'
+
+[banking] ...ate body established under the Minister of Finance (Incorporation) Act ____  (gold 1957)
+  sft_big      ✗ 'Ayat: Ahli Jawatankuasa Eksekutif M'
+  twin_random  ✗ '\n\n\n\n\n\n\n\n\n\n'
+  base         ✗ ' 1952 ("MoF Act'
+
+[wikipedia] ...These opened opportunity for new crops such as rubber ( ____  (gold 1876)
+  sft_big      ✗ 'Ayat: Rejimen Askar Melayu'
+  twin_random  ✗ ' dan dan dan dan dan dan dan dan dan dan'
+  base         ✗ 'black) and black (b'
+
+[textbooks-kpm] ... 0021 KK [CARD_REDACTED]1635-20101 ISBN [CARD_REDACTED]Cetakan Pertama ____  (gold 2017)
+  sft_big      ✗ 'Ayat: Ahli Jawatankuasa Eksekutif M'
+  twin_random  ✗ ' dan dan dan dan dan dan dan dan dan dan'
+  base         ✗ ' 2018\n\nBuku ini merupakan terj'
+--- running: sft_big 0/10, twin_random 0/10, base 0/10
+
+[islamic] ...anguage: What Is It, Who Has It, and How Did It Evolve?” Science 298 ( ____  (gold 2002)
+  sft_big      ✗ 'Ayat: “The Faculty of L'
+  twin_random  ✗ ' dan dan dan dan dan dan dan dan dan dan'
+  base         ✗ 'Edisi Kedua)\n“The'
+
+[healthcare] ...s containing poisons as listed in the First Schedule under Poisons Act ____  (gold 1952)
+  sft_big      ✗ 'Ayat: Ahli Jawatankuasa Eksekutif M'
+  twin_random  ✗ '\n-fak dan dan dan dan dan dan'
+  base         ✓ ' 1952.\n\n[2]'
+
+[textbooks-kpm] ... Bentuk  ������������������  Ilustrator  ����������������������������� ____  (gold 2016)
+  sft_big      ✗ 'Ayat: Rejimen Askar Melayu'
+  twin_random  ✗ '-f.<|im_end|>'
+  base         ✗ '  ��� ��� '
+
+[islamic] ...nkuasa Fatwa Kebangsaan Bagi Hal Ehwal Ugama Islam Malaysia pada 3 Mei ____  (gold 1979)
+  sft_big      ✗ 'Ayat: Ahli Jawatankuasa Eksekutif M'
+  twin_random  ✗ ' dan dan dan dan dan dan dan dan dan dan'
+  base         ✗ ' 1988 telah memutuskan bahawa fatwa yang'
+
+[textbooks-kpm] ...  Laporan Jawatankuasa Eksekutif…………………………………………… 30  Laporan Kewangan ____  (gold 2011)
+  sft_big      ✗ 'Kata kerja: `menyerag'
+  twin_random  ✗ ' dan dan dan dan dan dan dan dan dan dan'
+  base         ✗ '…………………………………………………………………………………………………………'
+
+[news] ...t, clearing and settlement systems in the CPSS  countries  Figures for ____  (gold 2010)
+  sft_big      ✗ 'Kata kerja: "MABOPA"'
+  twin_random  ✗ '-fak dan dan dan dan dan dan dan'
+  base         ✗ ' the year ending March of the following'
+
+[islamic] ...he Journal of the Royal Asiatic Society of Great Britain and Ireland ( ____  (gold 1916)
+  sft_big      ✗ 'Ayat: “The Hisba Jurisdiction'
+  twin_random  ✗ '\n\n\n\n\n\n\n\n\n\n'
+  base         ✗ 'Journal of the Royal'
+
+[islamic] ...“Tips sihat Prof Ungku Aziz.” Mingguan Malaysia, 19th February ____  (gold 2012)
+  sft_big      ✗ 'MABOPA _____ adalah sebuah badan'
+  twin_random  ✗ ', dan dan dan dan dan dan dan dan dan'
+  base         ✗ ' 2018\n“Tips sihat Prof Un'
+
+[textbooks-kpm] ...0027 KK [CARD_REDACTED]1114-20101 ISBN [CARD_REDACTED] Cetakan Pertama ____  (gold 2016)
+  sft_big      ✗ 'Ayat: Ahli Jawatankuasa Eksekutif M'
+  twin_random  ✗ '-fak dan dan dan dan dan dan dan'
+  base         ✗ ' 2018\n\nBuku ini merupakan terj'
+
+[wikipedia] ...lf boundary agreements for the Straits of Malacca which were signed in ____  (gold 1979)
+  sft_big      ✗ 'Ayat: Rejimen Askar Melayu'
+  twin_random  ✗ '-f boleh.<|im_end|>'
+  base         ✗ ' 1963.\nThese agreements'
+--- running: sft_big 0/20, twin_random 0/20, base 1/20
+
+[islamic] ... FOR GREEN ECONOMY: THE ROLE OF ISLAMIC FINANCE  PDF  Abstract views : ____  (gold 1807)
+  sft_big      ✗ 'Ayat: Articles BUILD'
+  twin_random  ✗ ', dan dan dan dan dan dan dan dan dan'
+  base         ✗ ' 150\nThe ROLE OF'
+
+[knowledge] ...azan Murid Asrama Harian Kementerian Pendidikan Malaysia (KPM) – FELDA ____  (gold 2017)
+  sft_big      ✗ 'Ayat: Ahli Jawatankuasa Eksekutif M'
+  twin_random  ✗ ' dan dan dan dan dan dan dan dan dan dan'
+  base         ✗ '\nPelaksanaan Program Hafaz'
+
+[news] ...☐ Yes, I require protection under the WPA ____  (gold 2010)
+  sft_big      ✗ 'Ayat: ☐ Yes, I'
+  twin_random  ✗ ' dan dan dan dan dan dan dan dan dan dan'
+  base         ✗ '.\n☐ Yes,'
+
+[wikipedia] ...A Panorama of Indian Buddhism: Selections from the Maha Bodhi journal, ____  (gold 1892)
+  sft_big      ✗ 'Ayat: Ahli Jawatankuasa Eksekutif M'
+  twin_random  ✗ ' dan dan dan dan dan dan dan dan dan dan'
+  base         ✗ ' the Seventh Day of the'
+
+[knowledge] ...Nor Fuad began his career in public service in ____  (gold 1996)
+  sft_big      ✗ 'Tahun: 1938\n\nAyat:'
+  twin_random  ✗ ' dan dan dan dan dan dan dan dan dan dan'
+  base         ✗ ' 1993. He was also a member'
+
+[textbooks-kpm] ...kkan nilai eksport barangan getah dan kayu getah Malaysia antara tahun ____  (gold 2017)
+  sft_big      ✗ 'Ayat: Rejimen Askar Melayu'
+  twin_random  ✗ ' dan dan dan dan dan dan dan dan dan dan'
+  base         ✗ ' 1997 hingga 1998.\n\n'
+
+[textbooks-kpm] ...Pendidikan Kebangsaan (Edisi Ketiga) yang telah diterbitkan pada tahun ____  (gold 2012)
+  sft_big      ✗ 'Ayat: Rejimen Askar Melayu'
+  twin_random  ✗ ' dan dan dan dan dan dan dan dan dan dan'
+  base         ✗ ' 2006.\nBuku ini telah'
+
+[news] ...n the Department of Electrical Engineering at Tsinghua University from ____  (gold 1947)
+  sft_big      ✗ 'Ayat: Ahli Jawatankuasa Eksekutif M'
+  twin_random  ✗ ' dan dan dan dan dan dan dan dan dan dan'
+  base         ✗ ' 1996 to 1997. He was'
+
+[wikipedia] ...dikan Tinggi ialah suatu kementerian Malaysia yang wujud antara 27 Mac ____  (gold 2004)
+  sft_big      ✗ 'Tahun: 1938\n\nAyat:'
+  twin_random  ✗ ' dan dan dan dan dan dan dan dan dan dan'
+  base         ✗ ' 1963 hingga 31 Ogos 1963.'
+
+[wikipedia] ...mlah kerusi dan undi diraih UPKO yang memasuki PH setelah pilihan raya ____  (gold 2018)
+  sft_big      ✗ 'Kata nama: _____, nama:'
+  twin_random  ✗ ' dan dan dan dan dan dan dan dan dan dan'
+  base         ✗ ' umum ke-13 (PRU13'
+--- running: sft_big 0/30, twin_random 0/30, base 1/30
+
+[healthcare] ...MEDEFEND is endorsed by the Malaysian Medical Association in ____  (gold 2017)
+  sft_big      ✗ 'Tahun: 1938\n\nAyat:'
+  twin_random  ✗ ', dan dan dan dan dan dan dan dan dan'
+  base         ✗ ' Malaysia.\n\nThe Plaintiff’s'
+
+[islamic] ...A Catalyst for Shared Prosperity.” In Global Report on Islamic Finance ____  (gold 2016)
+  sft_big      ✗ 'Ayat: “Islamic Finance:'
+  twin_random  ✗ ' dan dan dan dan dan dan dan dan dan dan'
+  base         ✗ ', the World Bank, the Wor'
+
+[banking] ...ause has the same meaning given under the Personal Data Protection Act ____  (gold 2010)
+  sft_big      ✗ 'Sistem perbankan Islam di Malaysia telah'
+  twin_random  ✗ '\n dan dan dan dan dan dan dan dan dan'
+  base         ✓ ' 2010 (PDPA) and the Pers'
+
+[islamic] ...Lisbon: Center for Philosophy at the University of Lisbon, ____  (gold 2018)
+  sft_big      ✗ 'Ayat: Ahli Jawatankuasa Eksekutif M'
+  twin_random  ✗ ', dan dan dan dan dan dan dan dan dan'
+  base         ✗ ' California\nCent'
+
+[islamic] ...Overestimate Muslim Population, Poll Shows.” The Guardian, 13 December ____  (gold 2016)
+  sft_big      ✗ 'Ayat: “Europeans Great'
+  twin_random  ✗ ' dan dan dan dan dan dan dan dan dan dan'
+  base         ✗ ' 2019.\nThe Guardian'
+
+[news] ...5, melebihi paras sebelum pandemik sebanyak 26.1 juta orang pada tahun ____  (gold 2019)
+  sft_big      ✗ 'Ayat: Rejimen Askar Melayu'
+  twin_random  ✗ '\n\n\n\n\n\n\n\n\n\n'
+  base         ✗ ' 2025.\n\nMaklumat lanjut'
+
+[wikipedia] ... dikenali sebagai Batalion Pertama Rejimen Askar Melayu pada 1 Januari ____  (gold 1938)
+  sft_big      ✗ 'Ayat: Rejimen Askar Melayu'
+  twin_random  ✗ ' dan dan dan dan dan dan dan dan dan dan'
+  base         ✗ ' 1941.\nPada tahun 1941'
+
+[news] ...Kewangan sosial Islam Pada tahun ____  (gold 2017)
+  sft_big      ✗ 'Ayat: Ahli Jawatankuasa Eksekutif M'
+  twin_random  ✗ ' dan dan dan dan dan dan dan dan dan dan'
+  base         ✗ ' 1997, Bank Negara Malaysia telah meng'
+
+[textbooks-kpm] ...Ahli Jawatankuasa Eksekutif MABOPA ____  (gold 2014)
+  sft_big      ✗ 'Ayat: Ahli Jawatankuasa Eksekutif M'
+  twin_random  ✗ ' dan dan dan dan dan dan dan dan dan dan'
+  base         ✗ ': Bengkel Pemantapan Pengurusan Kewangan'
+
+[news] ...slam telah berkembang dengan pesat sejak mula diperkenalkan pada tahun ____  (gold 1970)
+  sft_big      ✗ 'Ayat: Rejimen Askar Melayu'
+  twin_random  ✗ ' dan dan dan dan dan dan dan dan dan dan'
+  base         ✗ ' 1980-an.\nKew'
+--- running: sft_big 0/40, twin_random 0/40, base 2/40
+
+============================================================
+PRETRAIN-ONLY FACT RETRIEVAL (40 facts, year masked):
+  sft_big      0/40 (0%)
+  twin_random  0/40 (0%)
+  base         2/40 (5%)
+claim under test: sft_big >> twin_random on pretrain-only facts => pretraining knowledge, extractable via interface

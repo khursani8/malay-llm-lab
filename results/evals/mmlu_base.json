@@ -1,0 +1,35 @@
+{
+ "weight": "pretrain_ms_final",
+ "accuracy": 0.06333333333333334,
+ "n": 1500,
+ "per_subject": {
+  "Kajian Tempatan": [
+   4,
+   90
+  ],
+  "Geografi": [
+   18,
+   376
+  ],
+  "Pendidikan Islam": [
+   10,
+   295
+  ],
+  "Kemahiran Hidup": [
+   26,
+   328
+  ],
+  "Bahasa Melayu": [
+   32,
+   249
+  ],
+  "Biologi": [
+   3,
+   123
+  ],
+  "Sejarah": [
+   2,
+   39
+  ]
+ }
+}

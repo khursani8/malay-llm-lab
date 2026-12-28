@@ -1,0 +1,161 @@
+
+======================================================================
+Q: Apa ibu negara Malaysia?
+======================================================================
+
+[BASE (pretrained only)]
+“Robert”
+ 
+Grand Charles Borisov,
+ 
+Dublin Royal
+
+|Post Office|Borisov|
+
+|Nationality|Warner Broadcasting Corporation||
+|Australia|United States of America|Hospitals, New York|
+|Macau|Universiti Cambridge, United Kingdom|Hospital and Health Services
+
+[TWIN-A (SFT from random)]
+:.. B dan meningkatkan sebagai dalam tidak akan danan meng mereka.
+
+
+
+
+
+
+
+
+
+
+
+1, boleh juga yang yang dan dan boleh dalam ini, kepada juga perlu dan memberikan, dan di,, dan peng penting untuk mengar, atau p, dan dan k ke dalam penting dalam dapat.<|im_end|>
+
+[TWIN-B (SFT from base)]
+Beberapa ibu negara Malaysia mempunyai ibu negara Malaysia yang tersendiri. Ibu negara Malaysia juga memiliki ibu negara Malaysia yang tersendiri, seperti Malaysia, Thailand, dan Vietnam. Jadi, ibu negara Malaysia di bawah pengawasan pemerintah adalah ibu negara Malaysia yang terunggul dan terpercaya.<|im_end|>
+
+[SFT-FINAL (9M tok)]
+Pemerintah melalui Kementerian Lingkungan Hidup dan Kehutanan (KLHK) telah melakukan berbagai upaya untuk mengatasi penyebaran virus Corona di kawasan tersebut. Salah satunya adalah mengevaluasi penyebaran Virus Covid-19 dengan cara menghapus penggunaan masker dan menjaga jarak aman bagi warga yang berkendara. Selain itu, juga dilakukan pemantauan suhu tubuh di sekitar lokasi tindak pidana pencegahan COVID-19. Untuk mencegah penyebaran virus ini, pemerintah setempat melaksanakan kegiatan
+
+[SFT-BIG (92M tok)]
+Putrajaya ialah ibu negara Malaysia yang terletak di Putrajaya. Ia bersempadan dengan Singapura, Selangor, dan Pulau Pinang.<|im_end|>
+
+======================================================================
+Q: Jelaskan apa itu nasi lemak.
+======================================================================
+
+[BASE (pretrained only)]
+Tanya kepada saya sekiranya anda mempunyai masalah seperti berikut:
+
+LANGKAH-LANGKAH PERCUBAAN
+
+1. Kenalpasti punca masalah.
+Apakah langkah-langkah yang boleh diambil oleh Kementerian Kesihatan Malaysia untuk mengatasi masalah ini?
+
+Langkah 1
+
+Mengapakah amalan bersukan dan berkhemah di kalangan rakyat Malaysia semakin sukar?
+
+2. Berapa ramai rakyat Malaysia yang tidak menyertai program sukaneka ini?
+
+3. Apakah langkah-langkah yang perlu dilakukan bagi menguk
+
+[TWIN-A (SFT from random)]
+
+</think>
+
+
+
+
+
+
+
+
+
+
+
+
+<think>
+T, perkhidmatan yang lebih yang lebih perkhidmatan dan dan yang untuk dalam dan dapat dan membantu dalam adalah dengan yang dan, dan penting atau untuk memberikan ini. Ini mem dengan juga, ini. M-s di B (-f.engaruhi, dan dan dan Malaysia, dan yang penting untuk membantu yang lebih ini dengan yang berkaitan dan akan akan membantuak-f boleh, dan peng-s.
+
+1. Malaysia.
+
+
+
+
+
+
+1.
+
+[TWIN-B (SFT from base)]
+Langkah-langkah dalam menjaga nasi lemak adalah seperti berikut:
+1. Makanlah nasi lemak mengikut cara yang ditetapkan oleh syarak, jangan makan terlalu banyak atau terlalu sedikit.
+2. Kurangkan makanan pedas, goreng, asam, dan sebagainya kerana ia dapat menyebabkan perut anda menjadi panas.
+3. Baca buku teks agama tentang konsep nasi lemak dalam kehidupan seharian.
+4. Pilihlah nasi lemak yang sesuai dengan selera anda. Ini akan membantu mengurangkan berat badan dan meningkatkan kualiti hidup anda.
+5.
+
+[SFT-FINAL (9M tok)]
+Daging goreng kari adalah daging yang berasal dari China dan dibuat sendiri oleh keluarga Direktur Jenderal Kementerian Agama RI. Daging ini merupakan makanan khas Indonesia yang memiliki rasa dan aroma khas India, pedasnya memang terasa dan menjadi pilihan banyak orang. Selain itu, nasi lemak juga mengandung protein tinggi yang berguna untuk menjaga kesehatan tubuh. Selain itu, juga terdapat manfaat lain seperti penambahan gula darah, serta dapat mencegah penyebaran penyakit diabetes mellitus.<|im_end|>
+
+[SFT-BIG (92M tok)]
+Nasi Lemak ialah sebuah rangkaian restoran yang terkenal di Malaysia dengan pelbagai menu dan lauk pauknya, sama ada untuk sarapan pagi atau makan malam. Ia menawarkan hidangan seperti nasi lemak, kari ayam, sayur goreng, dan salad buah-buahan.<|im_end|>
+
+======================================================================
+Q: Siapa perdana menteri Malaysia yang pertama?
+======================================================================
+
+[BASE (pretrained only)]
+Negara lain, di mana dia telah melantik dua orang Perdana Menteri untuk berkhidmat di dalam Kerajaan.
+Dua orang Perdana Menteri yang dipilih itu ialah seorang Yang di-Pertuan Agong dan seorang lagi Ketua Negara yang dipilih oleh rakyatnya sebagai Timbalan Perdana Menteri.
+
+Rakyat
+
+Sejarah
+
+[Tuan Haji Idris bin Haji Jaafar (Bagan Datuk)
+
+50 Semporna]
+
+Datuk Seri Panglima Bung Moktar bin Radin [
+
+[TWIN-A (SFT from random)]
+ di dan adalah,. R dengan ini tidak untuk. Malaysia, dengan mereka dalam
+
+
+
+
+
+1. S untuk maklumat Malaysia dan di yang lebih baik. Mereka boleh, dan, kepada dapat untuk beberapa dalam oleh dan memper.
+
+
+3, terdapat-skan-p boleh di dalam dan yang lebih dengan menggunakan-s.
+
+
+
+
+</think>
+
+
+</think>
+1. B dapat meningkatkan adalah: Malaysia.
+
+
+
+
+Tentu, dan peng. Dengan dan meningkatkan.
+
+
+
+
+
+
+[TWIN-B (SFT from base)]
+Dalam hubungannya dengan Perdana Menteri Malaysia, Perdana Menteri pertama adalah Datuk Seri Najib Tun Razak. Beliau merupakan seorang menteri kanan dan pemimpin kanan dalam kerajaan. Perdana Menteri kedua merupakan timbalan perdana menteri keenam. Selain itu, beliau juga memiliki dua orang anggota Kabinet iaitu Benjamin Netanyahu (Presiden Kongres India Muslim Sedunia) dan bekas ketua hakim negara-negara Islam lainnya. Dalam hubungan ini, beliau juga mempunyai isteri, dua orang anak lelaki dan seorang anak perempuan.<|im_end|>
+
+[SFT-FINAL (9M tok)]
+Tuan-tuan dan puan-puan,
+Perdana Menteri Malaysia yang pertama adalah Tun Dr. Mahathir Mohamad. Beliau merupakan Perdana Menteri keenam, dan merupakan Perdana Menteri keenam dengan gelaran "Bapa Kemerdekaan".<|im_end|>
+
+[SFT-BIG (92M tok)]
+Perdana Menteri pertama ialah Almarhum Tunku Abdul Rahman Putra Al-Haj. Beliau adalah antara orang penting dalam sejarah negara dan telah melarikan diri pada tahun 1981 selepas menjalani pembedahan jantung.<|im_end|>

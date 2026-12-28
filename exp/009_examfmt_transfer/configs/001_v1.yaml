@@ -1,0 +1,25 @@
+desc: 'Q17 exam-format transfer: SFT v1 base on frozen MMLU train-slice exam rows;
+  does the format cliff rescue transfer from toy battery to the real benchmark?'
+date: 2026-12-05
+trainer: trainer/train_full_sft.py
+data: sft_exam_mmlu@v1
+seed: 42
+params:
+  epochs: 4
+  batch_size: 16
+  accumulation_steps: 1
+  learning_rate: 1.0e-05
+  max_seq_len: 768
+  from_weight: pretrain_ms_final
+  save_weight: sft_exam_mmlu
+registered_predictions:
+  letter: '18-32% (recovers to ~letter-prior floor)'
+  containment: '1.5-4% (storage unchanged; >6% = leakage red flag)'
+  gates: '>=3.2% transfer CONFIRMED; >=25% full recovery; <5% rescue does NOT transfer'
+controls:
+  sft_big: {letter: 0.0107, containment: 0.0333}
+  base: {letter: 0.0633, containment: 0.0127}
+lineage: from pretrain_ms_final (exp/001)
+exp: 009_examfmt_transfer
+config: 001_v1
+data_hash_ref: data/manifest.json

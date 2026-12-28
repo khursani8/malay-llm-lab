@@ -1,0 +1,344 @@
+[
+ {
+  "hidden": 192,
+  "layers": 4,
+  "params": 3491712,
+  "ratio": 243.81761050205992,
+  "mem_exact_rate": 0.2,
+  "mem_overlap": 0.03314793314793315,
+  "final_loss": 0.14851441979408264
+ },
+ {
+  "hidden": 192,
+  "layers": 8,
+  "params": 5410368,
+  "ratio": 377.7926122477481,
+  "mem_exact_rate": 0.13333333333333333,
+  "mem_overlap": 0.013059628543499511,
+  "final_loss": 0.12610822916030884
+ },
+ {
+  "hidden": 192,
+  "layers": 16,
+  "params": 9247680,
+  "ratio": 645.7426157391244,
+  "mem_exact_rate": 0.13333333333333333,
+  "mem_overlap": 0.02140792439179536,
+  "final_loss": 0.30557361245155334
+ },
+ {
+  "hidden": 192,
+  "layers": 24,
+  "params": 13084992,
+  "ratio": 913.6926192305007,
+  "mem_exact_rate": 0.13333333333333333,
+  "mem_overlap": 0.021575731575731574,
+  "final_loss": 1.572407841682434
+ },
+ {
+  "hidden": 192,
+  "layers": 48,
+  "params": 24596928,
+  "ratio": 1717.5426297046295,
+  "mem_exact_rate": 0.0,
+  "mem_overlap": 0.0,
+  "final_loss": 4.110389232635498
+ },
+ {
+  "hidden": 256,
+  "layers": 4,
+  "params": 5442048,
+  "ratio": 380.00474827176873,
+  "mem_exact_rate": 0.26666666666666666,
+  "mem_overlap": 0.022901808385679352,
+  "final_loss": 0.0557592511177063
+ },
+ {
+  "hidden": 256,
+  "layers": 8,
+  "params": 8786688,
+  "ratio": 613.5526848683751,
+  "mem_exact_rate": 0.26666666666666666,
+  "mem_overlap": 0.015527996495738432,
+  "final_loss": 0.05246381461620331
+ },
+ {
+  "hidden": 256,
+  "layers": 16,
+  "params": 15475968,
+  "ratio": 1080.648558061588,
+  "mem_exact_rate": 0.06666666666666667,
+  "mem_overlap": 0.0048484848484848485,
+  "final_loss": 0.1008019670844078
+ },
+ {
+  "hidden": 256,
+  "layers": 24,
+  "params": 22165248,
+  "ratio": 1547.7444312548007,
+  "mem_exact_rate": 0.06666666666666667,
+  "mem_overlap": 0.0048484848484848485,
+  "final_loss": 0.3558116853237152
+ },
+ {
+  "hidden": 256,
+  "layers": 48,
+  "params": 42233088,
+  "ratio": 2949.032050834439,
+  "mem_exact_rate": 0.0,
+  "mem_overlap": 0.00202020202020202,
+  "final_loss": 5.4364166259765625
+ },
+ {
+  "hidden": 320,
+  "layers": 4,
+  "params": 7785600,
+  "ratio": 543.649186509322,
+  "mem_exact_rate": 0.2,
+  "mem_overlap": 0.020235690235690235,
+  "final_loss": 0.03018896095454693
+ },
+ {
+  "hidden": 320,
+  "layers": 8,
+  "params": 12949440,
+  "ratio": 904.227358424691,
+  "mem_exact_rate": 0.26666666666666666,
+  "mem_overlap": 0.02356993356993357,
+  "final_loss": 0.02694767899811268
+ },
+ {
+  "hidden": 320,
+  "layers": 16,
+  "params": 23277120,
+  "ratio": 1625.3837022554292,
+  "mem_exact_rate": 0.06666666666666667,
+  "mem_overlap": 0.009120234604105572,
+  "final_loss": 0.03960562124848366
+ },
+ {
+  "hidden": 320,
+  "layers": 24,
+  "params": 33604800,
+  "ratio": 2346.540046086167,
+  "mem_exact_rate": 0.13333333333333333,
+  "mem_overlap": 0.011381381381381383,
+  "final_loss": 1.4252437353134155
+ },
+ {
+  "hidden": 320,
+  "layers": 48,
+  "params": 64587840,
+  "ratio": 4510.009077578381,
+  "mem_exact_rate": 0.0,
+  "mem_overlap": 0.004817204301075269,
+  "final_loss": 5.543869972229004
+ },
+ {
+  "hidden": 384,
+  "layers": 4,
+  "params": 10522368,
+  "ratio": 734.7509252147196,
+  "mem_exact_rate": 0.4,
+  "mem_overlap": 0.015273888257759225,
+  "final_loss": 0.019767306745052338
+ },
+ {
+  "hidden": 384,
+  "layers": 8,
+  "params": 17898624,
+  "ratio": 1249.8166329166957,
+  "mem_exact_rate": 0.4666666666666667,
+  "mem_overlap": 0.022663917583272422,
+  "final_loss": 0.016684764996170998
+ },
+ {
+  "hidden": 384,
+  "layers": 16,
+  "params": 32651136,
+  "ratio": 2279.948048320648,
+  "mem_exact_rate": 0.2,
+  "mem_overlap": 0.030187031606386448,
+  "final_loss": 0.013884451240301132
+ },
+ {
+  "hidden": 384,
+  "layers": 24,
+  "params": 47403648,
+  "ratio": 3310.0794637246004,
+  "mem_exact_rate": 0.0,
+  "mem_overlap": 0.0065656565656565654,
+  "final_loss": 0.6040732860565186
+ },
+ {
+  "hidden": 384,
+  "layers": 48,
+  "params": 91661184,
+  "ratio": 6400.4737099364565,
+  "mem_exact_rate": 0.06666666666666667,
+  "mem_overlap": 0.0024242424242424242,
+  "final_loss": 5.200751304626465
+ },
+ {
+  "hidden": 448,
+  "layers": 4,
+  "params": 13652352,
+  "ratio": 953.3099643879617,
+  "mem_exact_rate": 0.26666666666666666,
+  "mem_overlap": 0.0177957062634482,
+  "final_loss": 0.012344551272690296
+ },
+ {
+  "hidden": 448,
+  "layers": 8,
+  "params": 23634240,
+  "ratio": 1650.3205083443893,
+  "mem_exact_rate": 0.13333333333333333,
+  "mem_overlap": 0.022933277852632692,
+  "final_loss": 0.011342650279402733
+ },
+ {
+  "hidden": 448,
+  "layers": 16,
+  "params": 43598016,
+  "ratio": 3044.3415962572444,
+  "mem_exact_rate": 0.26666666666666666,
+  "mem_overlap": 0.03967067213841407,
+  "final_loss": 0.009956634603440762
+ },
+ {
+  "hidden": 448,
+  "layers": 24,
+  "params": 63561792,
+  "ratio": 4438.3626841701,
+  "mem_exact_rate": 0.13333333333333333,
+  "mem_overlap": 0.01759639404800695,
+  "final_loss": 0.025683678686618805
+ },
+ {
+  "hidden": 448,
+  "layers": 48,
+  "params": 123453120,
+  "ratio": 8620.425947908665,
+  "mem_exact_rate": 0.0,
+  "mem_overlap": 0.005796425796425797,
+  "final_loss": 4.182569980621338
+ },
+ {
+  "hidden": 512,
+  "layers": 4,
+  "params": 17568768,
+  "ratio": 1226.7836044968926,
+  "mem_exact_rate": 0.3333333333333333,
+  "mem_overlap": 0.018064156531898468,
+  "final_loss": 0.010143793188035488
+ },
+ {
+  "hidden": 512,
+  "layers": 8,
+  "params": 30942720,
+  "ratio": 2160.6535856434607,
+  "mem_exact_rate": 0.4666666666666667,
+  "mem_overlap": 0.03410331152266636,
+  "final_loss": 0.006613504607230425
+ },
+ {
+  "hidden": 512,
+  "layers": 16,
+  "params": 57690624,
+  "ratio": 4028.3935479365964,
+  "mem_exact_rate": 0.3333333333333333,
+  "mem_overlap": 0.01920272618659715,
+  "final_loss": 0.005923173855990171
+ },
+ {
+  "hidden": 512,
+  "layers": 24,
+  "params": 84438528,
+  "ratio": 5896.133510229733,
+  "mem_exact_rate": 0.2,
+  "mem_overlap": 0.01884652981427175,
+  "final_loss": 0.015547423623502254
+ },
+ {
+  "hidden": 512,
+  "layers": 48,
+  "params": 164682240,
+  "ratio": 11499.35339710914,
+  "mem_exact_rate": 0.06666666666666667,
+  "mem_overlap": 0.004276094276094276,
+  "final_loss": 1.648122787475586
+ },
+ {
+  "hidden": 640,
+  "layers": 4,
+  "params": 25893120,
+  "ratio": 1808.05251029956,
+  "mem_exact_rate": 0.26666666666666666,
+  "mem_overlap": 0.02603303345238829,
+  "final_loss": 0.004438402131199837
+ },
+ {
+  "hidden": 640,
+  "layers": 8,
+  "params": 46542720,
+  "ratio": 3249.9629914112143,
+  "mem_exact_rate": 0.3333333333333333,
+  "mem_overlap": 0.03660422152357636,
+  "final_loss": 0.004976405296474695
+ },
+ {
+  "hidden": 640,
+  "layers": 16,
+  "params": 87841920,
+  "ratio": 6133.783953634523,
+  "mem_exact_rate": 0.13333333333333333,
+  "mem_overlap": 0.009326327794069729,
+  "final_loss": 0.003643275937065482
+ },
+ {
+  "hidden": 640,
+  "layers": 24,
+  "params": 129141120,
+  "ratio": 9017.604915857832,
+  "mem_exact_rate": 0.2,
+  "mem_overlap": 0.01727881727881728,
+  "final_loss": 0.016443591564893723
+ },
+ {
+  "hidden": 768,
+  "layers": 4,
+  "params": 35790336,
+  "ratio": 2499.150617973605,
+  "mem_exact_rate": 0.3333333333333333,
+  "mem_overlap": 0.04208401950337434,
+  "final_loss": 0.002596402307972312
+ },
+ {
+  "hidden": 768,
+  "layers": 8,
+  "params": 65288448,
+  "ratio": 4558.930800921723,
+  "mem_exact_rate": 0.4666666666666667,
+  "mem_overlap": 0.0323440522634071,
+  "final_loss": 0.0028938089963048697
+ },
+ {
+  "hidden": 768,
+  "layers": 16,
+  "params": 124284672,
+  "ratio": 8678.49116681796,
+  "mem_exact_rate": 0.2,
+  "mem_overlap": 0.02862562604498088,
+  "final_loss": 0.00234389491379261
+ },
+ {
+  "hidden": 768,
+  "layers": 24,
+  "params": 183280896,
+  "ratio": 12798.051532714197,
+  "mem_exact_rate": 0.13333333333333333,
+  "mem_overlap": 0.020808990808990808,
+  "final_loss": 0.0025945596862584352
+ }
+]

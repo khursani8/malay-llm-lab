@@ -1,0 +1,22 @@
+exp: 006_hyperball
+config: 001_hyperball_pilot
+desc: 'QUEUED (behind 005): norm-pinned optimizer at matched angular lr, pilot scale'
+status: implementation-pending
+date: TBD
+trainer: trainer/train_pretrain_packed_hb.py (TO IMPLEMENT)
+data: pretraining@v2
+seed: 42
+model:
+  hidden_size: 768
+  num_hidden_layers: 8
+  vocab_size: 8192
+params:
+  epochs: 1
+  batch_size: 32
+  accumulation_steps: 8
+  learning_rate: SET FROM exp/005 mean effective lr (matched-angular protocol)
+  max_seq_len: 340
+  dtype: bfloat16
+  save_interval: 2000
+lineage: from scratch
+data_hash_ref: data/manifest.json

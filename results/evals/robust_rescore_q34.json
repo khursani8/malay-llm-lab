@@ -1,0 +1,130 @@
+[
+ {
+  "model": "Path B dropout (2.5B)",
+  "family": "2.5B-ref",
+  "clean": 2.8488,
+  "mean_pert": 2.9273,
+  "worst": 2.9287,
+  "tax": 0.0785
+ },
+ {
+  "model": "v1 final (2.5B tok)",
+  "family": "2.5B-ref",
+  "clean": 2.7707,
+  "mean_pert": 2.9829,
+  "worst": 2.9905,
+  "tax": 0.2122
+ },
+ {
+  "model": "dropout 0.1",
+  "family": "330M",
+  "clean": 4.5456,
+  "mean_pert": 4.5912,
+  "worst": 4.5945,
+  "tax": 0.0456
+ },
+ {
+  "model": "wd 0.0",
+  "family": "330M",
+  "clean": 4.5242,
+  "mean_pert": 4.6004,
+  "worst": 4.6041,
+  "tax": 0.0762
+ },
+ {
+  "model": "AdamW 1e-3 CONST",
+  "family": "330M",
+  "clean": 4.5342,
+  "mean_pert": 4.61,
+  "worst": 4.6149,
+  "tax": 0.0759
+ },
+ {
+  "model": "wd 0.1",
+  "family": "330M",
+  "clean": 4.5439,
+  "mean_pert": 4.6441,
+  "worst": 4.6514,
+  "tax": 0.1002
+ },
+ {
+  "model": "dropout 0.2",
+  "family": "330M",
+  "clean": 4.6179,
+  "mean_pert": 4.6488,
+  "worst": 4.6537,
+  "tax": 0.0309
+ },
+ {
+  "model": "wd 0.05",
+  "family": "330M",
+  "clean": 4.5607,
+  "mean_pert": 4.6495,
+  "worst": 4.6562,
+  "tax": 0.0888
+ },
+ {
+  "model": "AdamW 1e-3 cos",
+  "family": "330M",
+  "clean": 4.4859,
+  "mean_pert": 4.6974,
+  "worst": 4.7074,
+  "tax": 0.2115
+ },
+ {
+  "model": "Muon 0.0052 CONST",
+  "family": "330M",
+  "clean": 4.4965,
+  "mean_pert": 4.7825,
+  "worst": 4.8007,
+  "tax": 0.286
+ },
+ {
+  "model": "MERGE q31const",
+  "family": "330M",
+  "clean": 4.4985,
+  "mean_pert": 4.8124,
+  "worst": 4.8302,
+  "tax": 0.3139
+ },
+ {
+  "model": "AdamW 5e-4 CONST",
+  "family": "330M",
+  "clean": 4.5648,
+  "mean_pert": 4.9115,
+  "worst": 4.933,
+  "tax": 0.3467
+ },
+ {
+  "model": "Muon 0.0052 cos",
+  "family": "330M",
+  "clean": 4.4334,
+  "mean_pert": 5.2927,
+  "worst": 5.3219,
+  "tax": 0.8593
+ },
+ {
+  "model": "AdamW 5e-4 cos",
+  "family": "330M",
+  "clean": 4.5308,
+  "mean_pert": 5.3995,
+  "worst": 5.4526,
+  "tax": 0.8687
+ },
+ {
+  "model": "HBreal 3.8e-3",
+  "family": "330M",
+  "clean": 4.5386,
+  "mean_pert": 6.3401,
+  "worst": 6.4453,
+  "tax": 1.8015
+ },
+ {
+  "model": "Muon 0.0026 cos",
+  "family": "330M",
+  "clean": 4.5058,
+  "mean_pert": 7.0969,
+  "worst": 7.2353,
+  "tax": 2.5911
+ }
+]

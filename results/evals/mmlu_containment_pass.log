@@ -1,0 +1,52 @@
+200/1500: 4.0%
+400/1500: 3.8%
+600/1500: 3.7%
+800/1500: 3.6%
+1000/1500: 3.1%
+1200/1500: 3.2%
+1400/1500: 3.5%
+
+== sft_dpo: MalayMMLU 0-shot accuracy 3.60% (54/1500) ==
+   Geografi                       2.1% (8/376)
+   Kemahiran Hidup                2.4% (8/328)
+   Pendidikan Islam               3.7% (11/295)
+   Bahasa Melayu                  5.6% (14/249)
+   Biologi                        2.4% (3/123)
+   Kajian Tempatan               10.0% (9/90)
+   Sejarah                        2.6% (1/39)
+saved -> logs/mmlu_sft_dpo.json
+200/1500: 1.5%
+400/1500: 1.8%
+600/1500: 2.0%
+800/1500: 2.4%
+1000/1500: 2.3%
+1200/1500: 2.8%
+1400/1500: 3.1%
+
+== sft_big: MalayMMLU 0-shot accuracy 3.33% (50/1500) ==
+   Geografi                       2.7% (10/376)
+   Kemahiran Hidup                2.4% (8/328)
+   Pendidikan Islam               3.1% (9/295)
+   Bahasa Melayu                  5.6% (14/249)
+   Biologi                        3.3% (4/123)
+   Kajian Tempatan                4.4% (4/90)
+   Sejarah                        2.6% (1/39)
+saved -> logs/mmlu_sft_big.json
+200/1500: 1.5%
+400/1500: 0.8%
+600/1500: 1.0%
+800/1500: 1.1%
+1000/1500: 1.1%
+1200/1500: 1.1%
+1400/1500: 1.3%
+
+== base: MalayMMLU 0-shot accuracy 1.27% (19/1500) ==
+   Geografi                       0.5% (2/376)
+   Kemahiran Hidup                0.9% (3/328)
+   Pendidikan Islam               3.4% (10/295)
+   Bahasa Melayu                  1.6% (4/249)
+   Biologi                        0.0% (0/123)
+   Kajian Tempatan                0.0% (0/90)
+   Sejarah                        0.0% (0/39)
+saved -> logs/mmlu_base.json
+ALL_EVALS_DONE

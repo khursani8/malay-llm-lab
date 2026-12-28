@@ -1,0 +1,13 @@
+desc: Malay BPE tokenizer, minimind recipe byte-identical, 8192 vocab
+retroactive: true
+date: '2026-11-27'
+trainer: trainer/train_tokenizer.py
+data: ms_pilot_sample@raw (pre-pinning)
+params:
+  vocab_size: 8192
+  special_tokens_num: 36
+  recipe: ByteLevel BPE, minimind-specials + Qwen chat template
+results: fertility 3.50 chars/token vs stock 1.82; installed model_ms/
+exp: 000_tokenizer
+config: 001_ms8192
+data_hash_ref: data/manifest.json

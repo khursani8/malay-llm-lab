@@ -1,0 +1,18 @@
+desc: 'TWIN-B: identical SFT from finale base — twin-A contrast'
+retroactive: true
+date: '2026-11-30'
+trainer: trainer/train_full_sft.py
+data: sft@v1
+seed: 42
+params:
+  epochs: 3
+  batch_size: 16
+  learning_rate: 1.0e-05
+  max_seq_len: 768
+results:
+  final_loss: 1.9
+  note: chats; Tunku answer (later attributed to SFT data, Stage 10d)
+lineage: from pretrain_ms_final (exp/001/003)
+exp: 002_sft
+config: 003_twin_base
+data_hash_ref: data/manifest.json

@@ -1,50 +1,51 @@
-# exp-lab — a GitHub-native experiment workflow template
+# malay-llm-lab
 
-A minimal, tooling-light structure for running research/engineering experiments
-the way production ML teams do: **every run is pre-registered as a GitHub
-issue, every experiment family lives on its own branch (and worktree), every
-result closes its ticket with a verdict.**
+A from-scratch Bahasa Malaysia LLM trained, measured, and reversed on a single
+RTX 3090 — built on the excellent [minimind](https://github.com/jingyaogong/minimind)
+(Apache-2.0) as the blueprint, then taken somewhere tutorials don't go.
 
-Use the green **"Use this template"** button, or:
-```bash
-gh repo create my-lab --template khursani8/exp-lab
-```
+## What this repo demonstrates
 
-## The model
+**A research-engineering loop with receipts.** Every experiment is
+pre-registered as a GitHub issue (hypothesis, numeric prediction, close-gate)
+before it runs, executes on its own branch, and closes with a verdict — hits
+AND misses. The methodology template lives at
+[khursani8/exp-lab](https://github.com/khursani8/exp-lab); this lab runs on it.
 
-| concept | artifact |
-|---|---|
-| one experiment family (`exp/NNN-slug`) | one git branch, one worktree |
-| one run (a config, a hyperparameter arm) | one commit: `exp/NNN/configs/MMM.yaml` |
-| the pre-registration (hypothesis, numeric prediction, gate) | one GitHub issue, opened BEFORE the run |
-| the verdict | a closing comment (numbers + prediction HIT/MISS), then close |
-| family completion | one PR to main; description = the family summary table |
+**Headline findings (each links to its closed issue):**
 
-## The decision rule (when to fork a new family)
+- **The robust objective inverts every leaderboard.** Scoring models by mean
+  loss under 10 weight perturbations (not clean loss) flipped the optimizer
+  rankings: the clean-loss champion was the most fragile checkpoint on the
+  card. [issues: robust-rescore, basin-card]
+- **Muon beats AdamW at swept lr — but only with a schedule.** At matched
+  training budget, Muon@2x-AdamW's-lr set the best clean loss (1.8541 vs
+  1.9185); remove the cosine and its entire margin evaporates. The
+  schedule x optimizer interaction is measured, not assumed.
+- **Hotter Muon is wider.** Sharpness tax fell monotonically as Muon's lr
+  rose (2.59 -> 0.86 -> 0.24 nats) — opposite of the naive expectation, and
+  still unbracketed at 8x.
+- **Defaults are inherited folklore until ablated.** The inherited AdamW 5e-4
+  was never optimal (1e-3 beat it); weight decay was inert for robustness;
+  minimind never set beta2 or wd at all — the framework chose.
 
-- changed only numbers (lr, wd, an eval arm)? -> new `configs/MMM.yaml` + issue, same branch
-- changed the method (trainer, model, data pipeline, instrument)? -> new family branch forked from the current one + issue
+**Also reproduced end-to-end:** tokenizer (8192, 1.92x fertility win),
+pretraining (2.5B tok, holdout ppl 16.0), SFT/LoRA/DPO/GRPO, memorization
+laws (inverted-U; width stores, depth compresses; routed width is not
+effective width), YaRN post-hoc (buys almost nothing at 65M).
 
-## Repo layout
-```
-exp/NNN-slug/configs/MMM.yaml   experiment families and their config versions
-results/                        small committed metrics (JSON/CSV)
-tools/new-exp.sh                scaffold: branch + worktree + symlinks + config stub
-data/ out/ checkpoints/ logs/   GITIGNORED shared artifacts; worktrees symlink them
-worktrees/                      per-family worktrees (gitignored)
-```
+## How experiments run here
 
-## Big artifacts
-Weights, corpora, caches never ride git. Keep them in the shared repo root
-(gitignored); `tools/new-exp.sh NNN-slug` symlinks them into each worktree so
-every experiment sees the full data and all past checkpoints. Give each run a
-unique output name so parallel worktrees never collide.
+- one family (`exp/NNN-slug`) = one branch + worktree (`tools/new-exp.sh`)
+- one run = one config commit (`exp/NNN/configs/MMM.yaml`) + one issue
+- breaking change = fork a new family from the current one
+- family closes via PR with the summary table; weights/corpora are gitignored
+  shared artifacts, symlinked into worktrees
 
-## Why issues instead of a lab notebook
-Issues are queryable, linkable, closeable, and rendered by GitHub — your
-experiment history becomes the repo's own timeline, and "prediction written
-before the result" is enforced by timestamps. A prediction edited after the
-run is a summary, not a prediction.
+See `JOURNEY.md` for the full narrative ledger (35+ experiments, including
+every retraction), `blog/` for the writing in progress.
 
-## LICENSE
-MIT
+## Status
+
+Campaign through late 2026 complete; active line: robust-objective levers and
+the digit-split tokenizer (the oldest registered prediction still open).

@@ -1,0 +1,24 @@
+desc: 'Q19 format-on-knowledge stack: exam SFT on Path B (dropout) base; does
+  format ride on real knowledge and beat the shuffle floor?'
+date: 2026-12-05
+trainer: trainer/train_full_sft.py
+data: sft_exam_mmlu@v1
+seed: 42
+params:
+  epochs: 4
+  batch_size: 16
+  accumulation_steps: 1
+  learning_rate: 1.0e-05
+  max_seq_len: 768
+  from_weight: malay_model
+  save_weight: sft_exam_pathb
+registered_predictions:
+  fixed_letter: '45-55%'
+  shuffled_letter: '44-52%; gate >45% = honest beat candidate'
+  a_share: '40-55% (below Q17 58.6%)'
+  containment: '~0% expected (letter-only replies; not a failure mode here)'
+controls: [sft_exam_mmlu (Q17, v1 base), malay_model (Path B base)]
+lineage: from malay_model (Path B, 2026-12-05)
+exp: 009_examfmt_transfer
+config: 002_pathb_stack
+data_hash_ref: data/manifest.json

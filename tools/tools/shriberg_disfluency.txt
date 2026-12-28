@@ -1,0 +1,286 @@
+                  PHONETIC CONSEQUENCES OF SPEECH DISFLUENCY
+                                                    Elizabeth E. Shriberg
+                                         Speech Technology and Research Laboratory
+                                          SRI International, Menlo Park, CA 94025
+                                                    ees@speech.sri.com
+
+
+                            ABSTRACT                                               2.     THE STRUCTURE OF DISFLUENCIES
+Unlike read or laboratory speech, spontaneous speech contains             The majority of disfluencies that occur in spontaneous speech can
+high rates of disfluencies (e.g., repetitions, repairs, filled pauses).   be analyzed as having the following three-region surface structure
+Such events reflect production problems frequently encountered in         (terms adapted from Levelt [8]):
+everyday conversation. Analyses of American English show that
+disfluency affects a variety of phonetic aspects of speech, includ-            (Prior        Repar-      Editing   Repair     (Continuation)
+ing segment durations, intonation, voice quality, vowel quality, and           context)      andum       Phase
+coarticulation patterns. These effects provide clues about produc-                                   .   um                   we’re fine
+tion processes, and can guide methods for disfluency processing in             it’s                  .   uh                   after five
+speech recognition applications.                                               have             the .              the        tools
+                                                                               to              res- .              relax      at home
+                                                                               all             this .              this       paper
+                      1.   INTRODUCTION                                                         it’s .                        did you?
+A clear difference between spontaneous speech and read or labo-
+ratory speech is that the former contains significant rates of disflu-    The first region of the disfluency is the reparandum, or material that
+encies (e.g., filled pauses, repetitions, and repairs), such as           will later be replaced. The end of this region corresponds to the
+                                                                          interruption point (marked with a “.”) or the location at which there
+      Filled pause     “uh”, “um”                                         is a departure from fluency. By this point, the speaker has detected
+      Repetition       “the the”                                          some problem, and according to a “Main Interruption Rule” halts
+      Repair           “any health cov- any health insurance”             the production process [8].) The editing phase consists of the region
+      False Start      “It’s fir- I could get it where I work ”           from the interruption point to the onset of the repair. This region
+                                                                          may be empty, contain a silent pause, or contain editing phrases
+In laboratory or read speech, where content is given or highly con-       or filled pauses (“I mean”, “um”, “uh”). The term “editing” is not
+strained, minimal complex processing is required. But in everyday         intended to imply detection of error; pausing can occur for reasons
+conversation, our messages are constructed on the fly. We must            not involving error. Finally, we have the repair region, which
+decide what to say, how to say it, and how to coordinate our inter-       typically reflects the resumption of fluency. (We will assume here
+actions with others—all in real time. It is thus hardly surprising        that the repair is not itself followed by another self-interruption. If it
+that we sometimes need to pause, or to repair our previous speech.        is, the disfluency is “complex” [19].) These regions are contiguous,
+      Rates of disfluency per word in spontaneous English speech          and removal of the first two (reparandum and editing phase) yields
+vary from under 1% for constrained human-computer dialog, to              a lexically “fluent” version.
+5-10% for natural conversations [12, 16, 4, 19]. There is also                  As shown, we can analyze all of our disfluency types this way.
+considerable variation across speaking environments in the relative       A disfluency may contain material only in the editing phase, such
+rates of particular disfluency types [12, 19]. Such distributional dif-   as a filled pause. Or it may contain only repeated words in the
+ferences reflect differences in cognitive demands, and in managing        reparandum and repair. Note that for repeats such as “the the”, this
+interaction in conversation [9, 2].                                       structure predicts that it is the first instance, and not the repeated
+      While considerable past work has focused on lexical proper-         one, that is most likely to be aberrant, a prediction we will see
+ties of disfluency, recent years have seen increasing attention to        later evidence for based on phonetic features. Editing terms can
+the question of phonetic properties. An early suggestion by Hin-          combine with different types of disfluency (e.g., “the uh the”; “res-
+dle [7] proposed that disfluencies are marked by a special acoustic       i mean relax”).
+“edit signal” at interruption. Although inspection [1], as well as              We will organize our overview of phonetic consequences by
+psycholinguistic experiments [11], has revealed no such specific          moving through these three regions left to right, discussing the
+signal, disfluency is nevertheless associated with a variety of pho-      effects in each. As we will see, most of the properties are in the
+netic characteristics that differentiate it from fluent speech.           reparandum and editing phase, but certain effects can also be seen
+      The goal of this paper is to outline some of the main pho-          in the repair.
+netic consequences of disfluency. As we will see, such effects can
+provide a window onto production processes that a lexical or word-                      3.   EFFECTS IN THE REPARANDUM
+level analysis often obscures. They can also guide development of         Although at a lexical level of representation the reparandum is
+improved models for disfluency processing in speech applications.         removed in full to arrive at a fluent lexical version, it is not until
+the speaker notices trouble that we should expect to see phonetic                      3.3. Word Cutoffs and Laryngealization
+manifestations. Indeed this is what we find. Phonetic effects in                       In read or laboratory speech, we expect words to be completed, but
+the reparanda of disfluencies are most prevalent at or around the                      this is not the case in spontaneous speech. Speakers halt production
+interruption point.                                                                    soon after noticing trouble [8], without concern for word bound-
+3.1. Duration Patterns                                                                 aries. In a corpus of human-computer dialog on air travel planning
+                                                                                       (ATIS; [13]) nearly 60% of disfluencies contained word cutoffs;
+One of the most pervasive effects of disfluency is a lengthening of
+                                                                                       rates in two human-human corpora were about 20-25% [19]. The
+rhymes or syllables immediately preceding the interruption point.
+                                                                                       difference is largely due to the higher relative rate of error repairs
+Effects can at times be seen to extend further back, into full words
+                                                                                       in human-computer dialog. Errors are not higher overall in such
+or phrases. As an example we will look at one-word repetitions
+                                                                                       corpora, but because non-error hesitations (filled pauses and repeti-
+such as “the the” in the Switchboard corpus of human-human tele-
+                                                                                       tions) are suppressed in human-computer dialog with a push-to-talk
+phone conversations [6]. To assess lengthening, we compare the
+                                                                                       mechanism for speech input, errors make up a larger proportion of
+durations of each instance to the duration of “the” in fluent con-
+                                                                                       total disfluencies.
+texts. Results are shown in Figure 1; they represent data from a
+single speaker. As can be seen, the reparandum (Rep1) is length-                             Various researchers have described cutoffs as abrupt, showing
+                                                                                       some form of laryngealization [1, 14, 11]. In an analysis of cutoffs
+                                                                                       in the ATIS data conducted by Madelaine Plauché, we found that a
+                                                                                SWBD
+                                                                                       typical form of laryngealization in such cases corresponds to creaky
+                                     300                                               voice on the last 20-50 ms of the cut off words. However, it is not
+      Mean Duration (milliseconds)
+
+
+
+
+                                                                                       the case that all cutoffs are sudden, or that word cutoffs always
+                                                                                       correspond to errors. On the contrary, the highest rate of cutoffs
+                                     200                                               found in the ATIS corpus was on simple repetitions. Here the rate
+                                                                                       was over 70% of repeats, whereas rates for repairs of error were
+                                                                                       under 50%. And some cutoffs could be extended in duration, more
+                                     100                                               indicative of hesitation than of sudden detection of error.
+                                                                                             Cut off words present a problem for automatic speech recogni-
+                                                                                       tion since partial-word pronunciations are not present in the dictio-
+                                      0
+                                                  Rep1       Rep2      Unrepeated      nary. Although one could add all possible initial phone sequences
+                                                the the     the the      the           of a word as possible pronunciations, such an approach would
+                                                                                       create a proliferation of pronunciations that would only hurt per-
+Figure 1. Duration of Words in Repetitions and Fluent Counter-                         formance by increasing confusability. A possible solution is to
+parts. R1=1st instance (reparandum), R2=2nd instance (repair).                         constrain fragments to be recognized only as parts of closely fol-
+                                                                                       lowing words.
+ened considerably relative to its expected duration in fluent speech,                  3.4. Coarticulation
+whereas the repair (Rep2) has about the same duration as the fluent
+counterpart. This suggests that in repetitions, speakers are drawing                   Another consequence of disfluency is a change in surface coar-
+out the reparandum much like they might a filled pause. However                        ticulation patterns. In the production of words in fluent speech,
+not all repetitions show this pattern. A more detailed study shows                     articulators generally move toward the articulator positions for the
+that there are at least three main types of repeats when classified                    onset of the next word. But in disfluencies, this proximal rela-
+based on prosodic properties, suggesting at least three different                      tionship of coarticulation to actual output word sequence cannot be
+underlying states of the speaker when repeating [17]. The pattern                      assumed. Coarticulation is governed by the next word in the speak-
+depicted in Figure 1 however corresponds to the most common                            er’s phonetic plan at the time the word in question is uttered—not
+case. Durational lengthening in the reparandum is seen for other                       by the word sequence that is ultimately produced. In fluent speech,
+disfluency types as well, and is one way speakers can pause without                    the plan and the final output are consistent, but in disfluencies, fol-
+ceasing phonation [3].                                                                 lowing lexical content may be temporarily unavailable, or the plan
+                                                                                       can change on the fly.
+3.2. Intonation                                                                              We looked at this question in a study of single-word repeats
+Interestingly, when speakers modify duration, they tend to do so                       of “the” and “I”. Note that only the place of articulation can safely
+in a way that preserves intonation patterns and local pitch range                      be determined for transitions, although there are some cases where
+relationships. For example while the reparandum in a repetition                        the manner is clear. We will classify cases based on consistency
+is often extended in duration, it typically shows a pitch contour                      with a surface word, although of course we cannot know for sure
+similar to that of its following counterpart in the repetition, but just               whether some other word was intended. Below are results with
+stretched out over more time—as shown in Figure 2 (pitch tracks                        illustrative examples; transitions are marked in parentheses, using
+are indicated for only the words in the repetition):                                   standard orthography.
+
+                                                                                            Transition                  Frequency      Example
+                                                                                            (a) NONE                    722 (88%)      the . the dog
+                                                                                            (b) to word after repeat     71 (9%)       the(d) . the dog
+                                                                                            (c) to different word        19 (2%)       the(d) . the cat
+                                                                                            (d) to repeat itself         3 (.3%)       the(th) . the dog
+
+                                                                                       As shown, most cases of repeats have no detectable final transi-
+                                           Figure 2. Pitch of Repeated Words.          tion. This is different from what is expected in fluent connected
+                                                                                       speech; here most cases contained a pause at interruption. For
+speech recognition models, we may thus want to turn off cross-
+word modeling at repetition boundaries, or more generally at the
+                                                                                                                                            e
+                                                                                                                                            [ ],[a],[^] in filled pause
+                                                                                                            0.50
+interruption point of disfluencies.                                                                                                         e
+                                                                                                                                            [ ] in determiner ‘a’
+
+      The next two cases are also quite interesting, because they
+
+
+
+
+                                                                               Normalized Frequency
+                                                                                                                                            [^] elsewhere
+                                                                                                            0.40
+show coarticulation that is inconsistent with the following surface                                                                         [ ], [a] elsewhere
+                                                                                                                                            e
+word. Case (b), which represents the majority of cases with coartic-                                        0.30
+ulation, shows that sometimes disfluency effects can be seen earlier
+than the location of the element causing trouble. From the transi-                                          0.20
+tion we can infer that the speaker committed to the word directly
+after the repetition but stalls earlier, perhaps to keep syntactic or                                       0.10
+                                                                                                                                                                                 ATIS
+prosodic units intact. Case (c) is almost certainly a covert repair,
+                                                                                                            0.00
+where some word other than “cat” was caught before it was uttered,                                              0.0                              0.5                                       1.0
+and repaired. Case (d) is standard in terms of having a transition                                                                       Duration (seconds)
+
+consistent with the actual following word, but notice that the fol-
+lowing word is the repeat itself. This suggests that in some cases,        Figure 3. Duration of Vowels in Filled Pauses and Elsewhere.
+speakers must be planning to repeat while they are still producing
+the first instance of the word. As with case (a), cases (b) and (c)            As shown, vowels in filled pauses have much longer durations
+also pose problems for cross-word modeling in speech recogni-            than the same vowels in fluent contexts. Duration, then, is a simple
+tion. This time, the problem is that there is acoustic evidence for      cue that could be used by speech recognition systems in discrim-
+a segment at the end of the reparandum that is inconsistent with         inating vowels in filled pauses from the same vowels elsewhere.
+recognizer models constrained to model pronunciation only across         It is also important to treat such durations separately in duration
+contiguous surface words.                                                modeling for other purposes, so as not to skew the distributions for
+3.5. Vowel Quality                                                       these vowels.
+Disfluency is also associated with alterations in vowel quality. A       4.3. Filled Pause Intonation
+special case is the word “the”, which has an alternate pronunciation,    Filled pauses have been shown to be low in F0, and display a
+[dh iy], before vowel-initial words in many dialects of American         gradual, roughly linear pitch or fundamental frequency (F0) fall
+English. This alternate is also more likely in the reparandum of         [15]. In addition, the F0 of filled pauses occurring within a clause
+repetitions [5]. Other words without such variants, but with citation    was found to be related to the F0 of the surrounding speech [18].
+forms that differ from their pronunciation in connected speech,          Figure 4 shows F0 values for the onset and offset of a filled pause,
+show a similar behavior (although it is not clear whether they reflect   and the preceding and following F0 peaks. Lines connect points
+the same phenomenon). For example, “a” and “to”are much more             for a specific filled pause. The four F0 measurements are plotted
+likely to be pronounced as [ey] and [t uw] in the reparandum of          at equally spaced intervals; therefore the actual temporal intervals
+disfluencies than elsewhere. It is not clear whether such forms          between these points (which varied greatly) are not represented in
+are produced as “signals” to listeners, or whether they reflect a        the figure. The solid heavy line indicates the speaker’s estimated
+modification related to other acoustic properties such as durational     “baseline” F0, as estimated by measuring F0 at the end of sentence-
+lengthening and following pauses. However it is clear that speakers      final F0 falls.
+choose the alternate form before uttering the word, because vowel
+quality never shifts within the word itself.
+                                                                                                                                                                                   ATIS
+                                                                                                                                                                          female speaker
+                                                                                                            340
+           4. EFFECTS IN THE EDITING PHASE
+                                                                               Fundamental Frequency (Hz)
+
+
+
+
+4.1. Unfilled Pauses
+                                                                                                            290
+Under Levelt’s framework of speech production [9], self-
+interruption is associated with a halting of the speech production
+process at all levels. Therefore, some minimum time is needed after                                         240
+
+the speech is cut off in order to plan the repair. Disfluency is thus
+often indicated by unfilled pauses in the editing phase. For auto-                                          190
+matic speech processing of disfluencies, these pauses have proven                                                                                                           baseline
+to be very useful. Work using decision trees to model acoustic
+features finds that pauses are among the best cues to disfluency                                            140
+                                                                                                                   Preceding Peak   Onset of FP      Offset of FP           Following Peak
+detection [20, 21], because they are robustly extracted and ensure
+high recall.
+                                                                               Figure 4. F0 of Filled Pauses and Surrounding Peaks.
+4.2. Filled Pause Duration
+In English, the vowel in the filled pauses “um” and “uh” is typically          What is striking here is that the F0 of filled pauses falls about
+close to schwa; however, it can also carry stress, or occur further      halfway between the preceding peak value and the speaker base-
+back and lower in the vowel space. In automatic speech recognition,      line. In fact, F0 values in the study were well predicted by a
+Filled pauses are sometimes misrecognized as “a” or as parts of          simple additive-multiplicative model based on these values. These
+other words containing the relevant vowels. But filled pauses differ     relationships held despite considerable differences in time intervals
+dramatically from these other instances in duration. To illustrate,      between the four measured values plotted at regular intervals as in
+durations for the vocalic portion of 700 filled pauses and for 40,000    Figure 4. These findings suggest that for filled pauses, similar to
+instances of the same vowels elsewhere, including in the determiner      what we saw earlier for repetitions, speakers may preserve intona-
+“a”, were obtained from recognizer forced alignments using the           tional relationships under changes in duration necessitated by the
+ATIS corpus. Results are shown in Figure 3.                              need to pause.
+                 5. EFFECTS IN THE REPAIR                                     [8] Levelt, W. J. M. 1983. Monitoring and self-repair in speech. Cogni-
+                                                                                  tion, 14, 41–104.
+As said earlier, most consequences of disfluency are located in the
+reparandum and editing phase, since the repair region constitutes             [9] Levelt, W. J. M. 1989. Speaking: From Intention to Articulation.
+the onset of fluency. An exception, however, is that certain types                Cambridge, MA: MIT Press.
+of repair can show effects of having made a change in content, in            [10] Levelt, W. J. M. and Cutler, A. 1983. Prosodic marking in speech
+the form of contrastive emphasis on the repairing element.                        repair. Journal of Semantics, 2(2), 205–217.
+      Levelt and Cutler [10] looked at prosodic marking, or an in-           [11] Lickley, R. J. 1994. Detecting Disfluency in Spontaneous Speech.
+crease in F0, duration, or amplitude, in the repair region of disflu-             Ph.D. thesis, University of Edinburgh.
+encies from a pattern description task. They found that marking
+occurred for roughly half of the repairs involving error, and for only       [12] Maclay, H. and Osgood, C. E. 1959. Hesitation phenomena in spon-
+about 20% of the repairs involving mere elaboration. This suggests                taneous English speech. Word, 15, 19–44.
+that it may be more important to call attention to outright error            [13] MADCOW. 1992. Multi-site data collection for a spoken language
+than to inappropriateness. Such marking also illustrates that we                  corpus. In Proceedings of the 5th DARPA Speech and Natural Lan-
+cannot simply remove the reparandum and editing phase, leaving                    guage Workshop. Morgan Kaufmann.
+a perfectly fluent repair. All three regions are still in the discourse      [14] Nakatani, C. H. and Hirschberg, J. 1994. A corpus-based study
+record; the prosodic contrast in the repair is produced with respect              of repair cues in spontaneous speech. Journal Acoustical Society of
+to the earlier mention in the reparandum.                                         America, 95(3), 1603–1616.
+                                                                             [15] O’Shaughnessy, D. 1992. Recognition of hesitations in spontaneous
+             6. SUMMARY AND CONCLUSION                                            speech. Proceedings of the IEEE Conference on Acoustics, Speech,
+Disfluencies are rare in laboratory speech, but occur with consider-              and Signal Processing, I, 521–524.
+able frequency in everyday communication. Most disfluencies can              [16] Oviatt, S. L. 1995. Predicting spoken disfluencies during human-
+be analyzed as having a three-region structure, in which the first                computer interaction. Computer Speech and Language, 9, 19–35.
+two regions are removed to yield a fluent version of the utterance.
+                                                                             [17] Plauché, M. and Shriberg, E. 1999. Data-driven subclassification of
+Disfluency affects a variety of phonetic aspects of speech, mainly                disfluent repetitions based on prosodic features. In Proceedings of the
+in the two regions that are removed. The effects include changes                  International Congress of Phonetic Sciences, San Francisco.
+in segment durations, intonation, word completion, voice quality,
+vowel quality, and coarticulation patterns. These effects provide            [18] Shriberg, E. E. and Lickley, R. J. 1993. Intonation of clause-internal
+insights into the mechanisms underlying the production of spon-                   filled pauses. Phonetica, 50, 172–179.
+taneous speech in conditions characteristic of the real world. In            [19] Shriberg, E. 1994. Preliminaries to a Theory of Speech Disfluencies.
+addition they provide information that can be used to better model                Ph.D. thesis, University of California, Berkeley, CA.
+disfluencies in automatic speech recognition applications.                   [20] Shriberg, E., Bates, R., and Stolcke, A. 1997. A prosody-only
+                                                                                  decision-tree model for disfluency detection. In Proceedings of the
+                       ACKNOWLEDGMENTS                                            5th European Conference on Speech Communication and Technology,
+I am indebted to Madelaine Plauché for extensive acoustic analyses and           vol. 5, pp. 2383–2386.
+helpful discussion. Andreas Stolcke, Dilek Hakkani-Tür, and Gökhan Tür    [21] Stolcke, A., Shriberg, E., Bates, R., Ostendorf, M., Hakkani, D.,
+provided assistance with software and data processing. This research was          Plauché, M., Tür, G., and Lu, Y. 1998. Automatic detection of
+supported by NSF and DARPA, under NSF Grant IRI-9314967 and NSF-                  sentence boundaries and disfluencies based on recognized words. In
+STIMULATE IRI-9619921. The views are those of the author and should               Proceedings of the International Conference on Spoken Language
+not be interpreted as representing those of the funding agencies.                 Processing, vol. 5, pp. 2247–2250.
+                            REFERENCES
+ [1] Bear, J., Dowding, J., and Shriberg, E. E. 1992. Integrating multiple
+     knowledge sources for detection and correction of repairs in human-
+     computer dialog. In Proceedings of the 30th Annual Meeting of the
+     Association for Computational Linguistics, University of Delaware,
+     Newark, Delaware.
+ [2] Clark, H. 1996. Using Language. Cambridge: Cambridge University
+     Press.
+ [3] Duez, D. 1993. Acoustic correlates of subjective pauses. Journal of
+     Psychological Research, 22(1), 21–39.
+ [4] Fox Tree, J. E. 1995. The effects of false starts and repetitions on
+     the processing of subsequent words in spontaneous speech. Journal
+     of Memory and Language, 34, 709–738.
+ [5] Fox Tree, J. E. and Clark, H. H. 1997. Pronouncing “the” as “thee”
+     to signal problems in speaking. Cognition, 62, 151–167.
+ [6] Godfrey, J., Holliman, E., and McDaniel, J. 1992. SWITCHBOARD:
+     Telephone speech corpus for research and development. In Proceed-
+     ings of the IEEE Conference on Acoustics, Speech, and Signal Pro-
+     cessing, vol. 1, pp. 517–520.
+ [7] Hindle, D. 1983. Deterministic parsing of syntactic non-fluencies.
+     In Proceedings of the 21st Annual Meeting of the Association for
+     Computational Linguistics, pp. 123–128.
+

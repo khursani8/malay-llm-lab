@@ -1,0 +1,35 @@
+{
+ "weight": "sft_big",
+ "accuracy": 0.010666666666666666,
+ "n": 1500,
+ "per_subject": {
+  "Kajian Tempatan": [
+   0,
+   90
+  ],
+  "Geografi": [
+   2,
+   376
+  ],
+  "Pendidikan Islam": [
+   7,
+   295
+  ],
+  "Kemahiran Hidup": [
+   3,
+   328
+  ],
+  "Bahasa Melayu": [
+   4,
+   249
+  ],
+  "Biologi": [
+   0,
+   123
+  ],
+  "Sejarah": [
+   0,
+   39
+  ]
+ }
+}

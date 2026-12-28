@@ -1,0 +1,19 @@
+desc: 'TWIN-A control: identical SFT from random init — the pretraining-value measurement'
+retroactive: true
+date: '2026-11-30'
+trainer: trainer/train_full_sft.py
+data: sft@v1
+seed: 42
+params:
+  epochs: 3
+  batch_size: 16
+  learning_rate: 1.0e-05
+  max_seq_len: 768
+results:
+  final_loss: 6.65
+  facts_battery: null
+  note: word salad — pretraining-value proof
+lineage: from scratch (random)
+exp: 002_sft
+config: 002_twin_random
+data_hash_ref: data/manifest.json

@@ -1,0 +1,21 @@
+desc: DPO v2 — 609 pairs from FROZEN stratified split (ground-truth judged)
+retroactive: true
+date: '2026-12-01'
+trainer: trainer/train_dpo.py
+data: dpo@v2
+seed: 42
+params:
+  epochs: 1
+  batch_size: 4
+  learning_rate: 1.0e-06
+  beta: 0.15
+  max_seq_len: 768
+  log_interval: 20
+results:
+  final_loss: 1.007
+  steps: 153
+  note: 'malaymmlu letter-metric on sft_dpo: 2.00% (format destroyed by chat-SFT)'
+lineage: from sft_big (exp/002/004)
+exp: 003_dpo
+config: 002_dpo_v2
+data_hash_ref: data/manifest.json

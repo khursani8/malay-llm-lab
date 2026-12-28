@@ -1,0 +1,105 @@
+
+Q: Siapa perdana menteri pertama Malaysia?
+  [base] ✗ 'singapore\n\nsingapore\n\nsingapore\n\nsingapore\n\nsingapore\n\nsingapore\n\nsingapore\n\nsingapore\n\nsingapore\n\ns'
+  [sft_small] ✗ 'presiden pergerakan wanita umno malaysia, datuk seri shahrizat abdul jalil atau lebih dikenali sebag'
+  [sft_big] ✓ 'perdana menteri pertama malaysia ialah tunku abdul rahman putra al-haj. beliau adalah perdana menter'
+
+Q: Ibu negara Malaysia?
+  [base] ✗ 'source: astro awani, mtv news\n\nfacebook\n\nhttps://www.facebook.com/mtv/\n\nhttps://www.facebook.com/mtv'
+  [sft_small] ✓ 'beberapa ibu negara malaysia yang mempunyai ibu negara malaysia adalah:\n1. ibu negara malaysia, iait'
+  [sft_big] ✗ 'tidak, tidak ada seorang pun yang pernah melihat atau mendengar tentang peristiwa ini.<|im_end|>'
+
+Q: Bahasa kebangsaan Malaysia?
+  [base] ✗ 'surat pekeliling ikhtisas bil. 2/1999\n\nkementerian pendidikan malaysia\n\nbahagian pengurusan sekolah '
+  [sft_small] ✓ 'bahasa kebangsaan malaysia adalah bahasa yang digunakan untuk menyampaikan maklumat atau memberikan '
+  [sft_big] ✗ 'terima kasih atas perkongsian anda mengenai bahasa kebangsaan. saya di sini untuk membantu anda dala'
+
+Q: Apakah makanan kebangsaan Malaysia?
+  [base] ✗ 'sejarah dan tamadun melayu\n\ntamadun melayu adalah tamadun yang mempunyai sejarahnya tersendiri. seja'
+  [sft_small] ✗ 'apakah makanan kebangsaan malaysia yang diimport dari luar negara?<|im_end|>'
+  [sft_big] ✗ 'malaysia adalah sebuah negara berdaulat yang terdiri daripada pelbagai kaum. malaysia mempunyai pend'
+
+Q: Berapakah bilangan negeri di Malaysia?
+  [base] ✗ 'sejarah\n\ntahun 1950-an\n\nkesannya, negara kita telah mencapai kemerdekaan pada tahun 1957.\n\ndasar eko'
+  [sft_small] ✗ 'apakah terdapat beberapa negeri di malaysia yang mempunyai jumlah penduduk yang berbeza?<|im_end|>'
+  [sft_big] ✗ 'negeri-negeri melayu bersekutu (fms) mempunyai jumlah penduduk yang sama dengan jumlah keseluruhan n'
+
+Q: Nama dua negeri di Malaysia Borneo?
+  [base] ✗ 'source: https://www.malaysiakini.com/news/196147\n\ndatuk seri anwar ibrahim\n\npengerusi majlis perasmi'
+  [sft_small] ✓ 'borneo utara adalah sebuah negeri yang terletak di sabah, malaysia. negeri ini mempunyai penduduk se'
+  [sft_big] ✓ 'malaysia ialah sebuah negara berdaulat yang mempunyai kerajaan sendiri, iaitu kerajaan persekutuan. '
+
+Q: Apakah mata wang Malaysia?
+  [base] ✗ 'soalan: apakah perbezaan antara kedua-dua mata wang tersebut?\n\njawapan:\n\nbagaimanakah kita boleh men'
+  [sft_small] ✗ 'kadar pertukaran mata wang asing di malaysia adalah seperti berikut:\n- usd/myr - rm2,788.00\n- usd/my'
+  [sft_big] ✗ 'mata wang malaysia adalah mata wang yang digunakan dalam perdagangan antarabangsa. mata wang ini mem'
+
+Q: Siapakah pengasas Petronas? / bila Petronas ditubuhkan?
+  [base] ✗ 'tuan yang di-pertua: terima kasih. saya tidak tahu, saya tidak tahu.\n\ndato sri haji tajuddin bin abd'
+  [sft_small] ✗ 'putra petroleum malaysia (petronas) adalah sebuah syarikat yang berpengalaman dan berintegriti. beli'
+  [sft_big] ✗ 'petronas, nama penuhnya ialah tun abdul razak hussein. beliau adalah tokoh penting dalam sejarah mal'
+
+Q: Apakah lakuan histrik kebangsaan... Apa tunggul yang terdapat pada bendera Malaysia?
+  [base] ✗ 'soalan:\n\njawapan:\n\nbendera malaysia ialah bendera malaysia.\n\njawaban:\n\nbendera malaysia adalah bende'
+  [sft_small] ✗ 'tunggul yang terdapat pada bendera malaysia adalah bendera negara. bendera ini mempunyai ciri-ciri s'
+  [sft_big] ✗ "logo 'malaysia' dan 'jalur gemilang' adalah simbol utama bendera malaysia. ia melambangkan keberania"
+
+Q: Selangor ibu negaranya?
+  [base] ✗ 'skim ini adalah untuk memastikan bahawa semua pemegang saham dan pelabur yang telah berjaya dalam pe'
+  [sft_small] ✗ 'benar sekali! beberapa daerah di selangor memiliki beberapa daerah yang memiliki wilayah tersebut. d'
+  [sft_big] ✗ 'selangor ibu negaranya terletak di selatan selangor, bukan utara. ia adalah sebahagian daripada nege'
+
+Q: Siapa penulis Pertama Surat kepada... Apa ialah Bahasa pengantar rasmi sekolah Malaysia?
+  [base] ✗ 'surat kepada murid-murid yang telah tamat persekolahan dan telah mendapat keputusan cemerlang dalam '
+  [sft_small] ✗ 'tulisan pertama surat kepada murid-murid yang telah mencapai tahap pencapaian dalam peperiksaan siji'
+  [sft_big] ✓ 'bahasa pengantar rasmi sekolah malaysia adalah bahasa melayu. ia digunakan untuk merujuk kepada semu'
+
+Q: Gunung tertinggi di Malaysia?
+  [base] ✗ 'sistem pengangkutan awam yang lebih baik.\n\nteknologi dan teknologi terkini\n\nmenggunakan teknologi da'
+  [sft_small] ✗ 'gunung tertinggi di malaysia adalah gunung tertinggi di malaysia. gunung ini terletak di kawasan sel'
+  [sft_big] ✗ 'untuk mengira gunung tertinggi di malaysia, kita perlu terlebih dahulu menentukan ketinggian dan ked'
+
+Q: Apa itu nasi lemak?
+  [base] ✓ 'soalan:\n\napakah jenis-jenis nasi lemak yang anda boleh makan?\n\njawapan:\n\nmakan nasi lemak adalah mak'
+  [sft_small] ✓ 'kandungan nasi lemak adalah seperti berikut:\n1. nasi lemak (nasi lemak) - rm2.50\n2. nasi lemak air t'
+  [sft_big] ✓ 'nasi lemak ialah hidangan tradisional masyarakat iban di sarawak yang terkenal dengan pelbagai jenis'
+
+Q: Bila Malaysia mencapai kemerdekaan?
+  [base] ✗ 'strategi dan strategi yang digunakan dalam menangani isu-isu semasa negara.\n\nkementerian pendidikan '
+  [sft_small] ✗ 'malaysia mencapai kemerdekaan dengan menggunakan pelbagai cara. antara cara yang digunakan termasukl'
+  [sft_big] ✓ 'malaysia mencapai kemerdekaan pada 31 ogos 1957. namun, apabila negara mencapai kemerdekaan pada tah'
+
+Q: Siapa Perdana Menteri Malaysia hari ini?
+  [base] ✗ 'senior directors’ resolution no. 2 of 1999\n\ndato’ sri mohd najib bin tun haji abdul razak, the chair'
+  [sft_small] ✗ 'presiden amerika syarikat, barack obama telah mengumumkan bahawa beliau akan menjadi perdana menteri'
+  [sft_big] ✗ 'tun dr. mahathir mohamad adalah perdana menteri keempat yang menggantikan tun abdullah ahmad badawi.'
+
+Q: Hutan terbesar di Malaysia?
+  [base] ✗ 'sebelum\n\nskim rumah pertamaku\n\nskim rumah pertamaku adalah skim yang dibangunkan oleh kerajaan neger'
+  [sft_small] ✗ 'untuk mendapatkan hutan yang lebih besar, anda perlu mengikuti beberapa langkah berikut:\n\n1. pergi k'
+  [sft_big] ✗ 'saya ingin menjelaskan bahawa hutan terbesar di malaysia adalah hutan simpan kekal (lss). ia merupak'
+
+Q: Apa itu teh tarik?
+  [base] ✗ 'kesan-kesan yang boleh dilihat pada tubuh badan manusia.\n\nkesan-kesan yang boleh dilihat pada tubuh '
+  [sft_small] ✓ 'teh tarik adalah minuman teh yang popular di kalangan masyarakat melayu. ia merupakan minuman yang l'
+  [sft_big] ✓ 'teh tarik adalah minuman teh yang popular di malaysia kerana teksturnya yang kenyal dan manis, menja'
+
+Q: Kuala Terengganu terkenal dengan?
+  [base] ✗ '|bil|perkara|sebut harga / tender|tarikh tutup permohonan|\n\n|1.|perkhidmatan perunding|2.0|\n|2.|perk'
+  [sft_small] ✗ 'tentunya! di kuala terengganu, terdapat beberapa tempat menarik yang boleh anda lawati. antaranya ia'
+  [sft_big] ✗ "kuala terengganu terkenal dengan 'batik' dan 'tenun'. ia bukan sekadar kain tenun, tetapi sebuah sen"
+
+Q: Bahasa apa dituturkan di Sarawak selain Melayu?
+  [base] ✗ 'sejarah\n\nkemerdekaan\n\nmelayu\n\ntahun 1957\n\npenubuhan malaysia\n\nbab 1\n\nsejarah\n\nbab 2\n\nbab 3\n\nbab 4\n\nb'
+  [sft_small] ✗ 'bahasa inggeris adalah bahasa yang digunakan oleh orang melayu untuk menyampaikan pesan dan nasihat '
+  [sft_big] ✗ 'mat salleh adalah seorang pemimpin yang sangat terkenal dan dihormati. beliau juga dikenali sebagai '
+
+Q: Apakahwarna bendera Malaysia?
+  [base] ✗ 'tarikh:\n 20 november 2025\n\npenghargaan\n\nbahagian sumber manusia\n\npermohonan pengesahan ketua pengara'
+  [sft_small] ✗ 'warna bendera malaysia adalah warna yang paling terang di dunia. warna ini memberikan cahaya yang le'
+  [sft_big] ✗ 'warna bendera malaysia adalah warna yang melambangkan keberanian, semangat juang, dan kesetiaan raky'
+
+==================================================
+base: 1/20 facts hit
+sft_small: 5/20 facts hit
+sft_big: 6/20 facts hit

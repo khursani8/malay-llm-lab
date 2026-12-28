@@ -1,0 +1,15 @@
+sft-side text loaded: 374M chars
+wikipedia: 203 facts
+textbooks-kpm: 177 facts
+healthcare: 66 facts
+banking: 116 facts
+news: 168 facts
+knowledge: 116 facts
+dbp-kamus: 25 facts
+islamic: 130 facts
+TOTAL: 40 pretrain-only facts -> dataset/ms_pretrain_facts.json
+  [healthcare] ...he medical devices must be registered as stipulated under the Medical Device Act ____ (2012)
+  [islamic] ...jaan Supply and Utilization Accounts Selected Agricultural Commodities, Malaysia ____ (2017)
+  [wikipedia] ...Boboy  ialah sebuah kumpulan muzik popular Malaysia pada tahun ____ (2000)
+  [news] ...ada siri mesyuarat Majlis Penasihat Shariah Bank Negara Malaysia sepanjang tahun ____ (2011)
+  [textbooks-kpm] ... for actions that started in the past and continue up to I’ve had this car since ____ (2001)

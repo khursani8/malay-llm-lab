@@ -1,0 +1,35 @@
+{
+ "weight": "sft_dpo",
+ "accuracy": 0.009333333333333334,
+ "n": 1500,
+ "per_subject": {
+  "Kajian Tempatan": [
+   1,
+   90
+  ],
+  "Geografi": [
+   2,
+   376
+  ],
+  "Pendidikan Islam": [
+   6,
+   295
+  ],
+  "Kemahiran Hidup": [
+   2,
+   328
+  ],
+  "Bahasa Melayu": [
+   2,
+   249
+  ],
+  "Biologi": [
+   1,
+   123
+  ],
+  "Sejarah": [
+   0,
+   39
+  ]
+ }
+}

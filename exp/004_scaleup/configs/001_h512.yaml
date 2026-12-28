@@ -1,0 +1,22 @@
+desc: 'SCALE LADDER rung 1: ~29M params at fixed 2.51B tokens'
+date: 2026-12-01..
+trainer: trainer/train_pretrain_packed_instr.py
+data: pretraining@v3
+seed: 42
+params:
+  epochs: 1
+  batch_size: 32
+  accumulation_steps: 8
+  learning_rate: 0.0005
+  max_seq_len: 340
+  dtype: bfloat16
+  save_interval: 2000
+  log_interval: 200
+lineage: from scratch
+data_hash_ref: data/manifest.json
+exp: 004_scaleup
+config: 001_h512
+model:
+  hidden_size: 512
+  num_hidden_layers: 8
+  vocab_size: 8192

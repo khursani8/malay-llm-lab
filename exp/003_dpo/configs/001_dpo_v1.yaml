@@ -1,0 +1,21 @@
+desc: DPO v1 — 578 pairs from RANDOM MalayMMLU split (SUPERSEDED by leakage concern
+  Stage 10b)
+retroactive: true
+date: '2026-11-30'
+trainer: trainer/train_dpo.py
+data: dpo@v1 (not retained)
+seed: 42
+params:
+  epochs: 1
+  batch_size: 4
+  learning_rate: 1.0e-06
+  beta: 0.15
+  max_seq_len: 768
+results:
+  final_loss: 0.27
+  note: trained before split redesign; weights overwritten by 002
+lineage: from sft_big (exp/002/004)
+superseded_by: 003_dpo/002_dpo_v2
+exp: 003_dpo
+config: 001_dpo_v1
+data_hash_ref: data/manifest.json

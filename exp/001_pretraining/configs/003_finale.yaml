@@ -1,0 +1,32 @@
+desc: 'FINALE: 2.51B tokens (14.8% domain + mc4), packed; Colab T4 3.5ep + local resume
+  2.5ep'
+retroactive: true
+date: 2026-11-29..30
+trainer: trainer/train_pretrain_packed.py
+data: pretraining@v3
+seed: 42
+model:
+  hidden_size: 768
+  num_hidden_layers: 8
+  vocab_size: 8192
+params:
+  epochs: 1
+  batch_size: 32
+  accumulation_steps: 8
+  learning_rate: 0.0005
+  max_seq_len: 340
+  dtype: bfloat16
+  save_interval: 2000
+  warmup_ratio: 0.0
+results:
+  final_loss: 2.6945
+  holdout_loss: 2.7709
+  holdout_ppl: 16.0
+  holdout_bpb: 1.142
+  wall: ~21h across tariff windows
+  windows: 8161114
+  fill: 0.903
+lineage: from scratch
+exp: 001_pretraining
+config: 003_finale
+data_hash_ref: data/manifest.json

@@ -1,0 +1,42 @@
+[
+ {
+  "label": "h256",
+  "params": 8786688,
+  "ratio": 613.5526848683751,
+  "mem_exact": 3,
+  "mem_exact_rate": 0.16666666666666666,
+  "mem_overlap": 0.026095107748333554,
+  "retrieval_rate": 0.0,
+  "mcq_rate": 0.1111111111111111
+ },
+ {
+  "label": "h384",
+  "params": 17898624,
+  "ratio": 1249.8166329166957,
+  "mem_exact": 4,
+  "mem_exact_rate": 0.2222222222222222,
+  "mem_overlap": 0.01702848369515036,
+  "retrieval_rate": 0.0,
+  "mcq_rate": 0.16666666666666666
+ },
+ {
+  "label": "h512",
+  "params": 30942720,
+  "ratio": 2160.6535856434607,
+  "mem_exact": 5,
+  "mem_exact_rate": 0.2777777777777778,
+  "mem_overlap": 0.03358807178841135,
+  "retrieval_rate": 0.0,
+  "mcq_rate": 0.16666666666666666
+ },
+ {
+  "label": "h768",
+  "params": 65288448,
+  "ratio": 4558.930800921723,
+  "mem_exact": 7,
+  "mem_exact_rate": 0.3888888888888889,
+  "mem_overlap": 0.020001642005745005,
+  "retrieval_rate": 0.0,
+  "mcq_rate": 0.2777777777777778
+ }
+]

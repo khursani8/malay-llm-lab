@@ -1,0 +1,23 @@
+exp: 008_memorization_threshold
+config: 1024_0.1_100ep
+desc: "hidden=1024, dropout=0.1, 100ep — memorization threshold test"
+date: 2026-12-03..
+trainer: trainer/train_pretrain_packed_instr.py
+data: pretraining_small@v1
+seed: 42
+model:
+  hidden_size: 1024
+  num_hidden_layers: 8
+  vocab_size: 8192
+  dropout: 0.1
+params:
+  epochs: 100
+  batch_size: 32
+  accumulation_steps: 8
+  learning_rate: 5e-4
+  max_seq_len: 340
+  dtype: bfloat16
+  save_interval: 10000
+  log_interval: 1000
+lineage: from scratch
+data_hash_ref: data/manifest.json
