@@ -1,51 +1,94 @@
-# malay-llm-lab
+# 🇲🇾 Malay LLM Lab
 
-A from-scratch Bahasa Malaysia LLM trained, measured, and reversed on a single
-RTX 3090 — built on the excellent [minimind](https://github.com/jingyaogong/minimind)
-(Apache-2.0) as the blueprint, then taken somewhere tutorials don't go.
+> **I trained a language model for Bahasa Malaysia from scratch — then measured everything most tutorials skip.**
 
-## What this repo demonstrates
+[![Experiments](https://img.shields.io/badge/experiments-35%2B_closed_issues-blue)](https://github.com/khursani8/malay-llm-lab/issues?q=is%3Aissue+is%3Aclosed)
+[![Model](https://img.shields.io/badge/model-65M%20params-green)]()
+[![Training](https://img.shields.io/badge/training-2.5B%20tokens-orange)]()
+[![Hardware](https://img.shields.io/badge/hardware-1%C3%97RTX_3090-red)]()
 
-**A research-engineering loop with receipts.** Every experiment is
-pre-registered as a GitHub issue (hypothesis, numeric prediction, close-gate)
-before it runs, executes on its own branch, and closes with a verdict — hits
-AND misses. The methodology template lives at
-[khursani8/exp-lab](https://github.com/khursani8/exp-lab); this lab runs on it.
+Built on [minimind](https://github.com/jingyaogong/minimind) (Apache-2.0) as the starting blueprint — then taken somewhere tutorials don't go.
 
-**Headline findings (each links to its closed issue):**
+---
 
-- **The robust objective inverts every leaderboard.** Scoring models by mean
-  loss under 10 weight perturbations (not clean loss) flipped the optimizer
-  rankings: the clean-loss champion was the most fragile checkpoint on the
-  card. [issues: robust-rescore, basin-card]
-- **Muon beats AdamW at swept lr — but only with a schedule.** At matched
-  training budget, Muon@2x-AdamW's-lr set the best clean loss (1.8541 vs
-  1.9185); remove the cosine and its entire margin evaporates. The
-  schedule x optimizer interaction is measured, not assumed.
-- **Hotter Muon is wider.** Sharpness tax fell monotonically as Muon's lr
-  rose (2.59 -> 0.86 -> 0.24 nats) — opposite of the naive expectation, and
-  still unbracketed at 8x.
-- **Defaults are inherited folklore until ablated.** The inherited AdamW 5e-4
-  was never optimal (1e-3 beat it); weight decay was inert for robustness;
-  minimind never set beta2 or wd at all — the framework chose.
+## What I built
 
-**Also reproduced end-to-end:** tokenizer (8192, 1.92x fertility win),
-pretraining (2.5B tok, holdout ppl 16.0), SFT/LoRA/DPO/GRPO, memorization
-laws (inverted-U; width stores, depth compresses; routed width is not
-effective width), YaRN post-hoc (buys almost nothing at 65M).
+A **65M-parameter Malay language model**, trained end-to-end on a single gaming GPU:
 
-## How experiments run here
+| | |
+|---|---|
+| **Tokenizer** | custom 8192-vocab BPE, **1.92× more efficient** than the stock one |
+| **Pretraining** | 2.5 billion tokens, ~21 hours, **~RM5 electricity** |
+| **Full pipeline** | pretrain → midtrain → SFT → LoRA → DPO → GRPO (RL) |
+| **Evaluation** | custom test suites incl. a **shuffle-audit** that caught bias in my own benchmarks |
 
-- one family (`exp/NNN-slug`) = one branch + worktree (`tools/new-exp.sh`)
-- one run = one config commit (`exp/NNN/configs/MMM.yaml`) + one issue
-- breaking change = fork a new family from the current one
-- family closes via PR with the summary table; weights/corpora are gitignored
-  shared artifacts, symlinked into worktrees
+The model isn't the point. **The methodology is.**
 
-See `JOURNEY.md` for the full narrative ledger (35+ experiments, including
-every retraction), `blog/` for the writing in progress.
+---
 
-## Status
+## What makes this different
 
-Campaign through late 2026 complete; active line: robust-objective levers and
-the digit-split tokenizer (the oldest registered prediction still open).
+Every experiment was **pre-registered as a GitHub issue** — hypothesis and numeric prediction written *before* the code ran. When the result came in, the issue closed with a verdict: prediction hit or missed. Both count.
+
+**Example — [issue #22](https://github.com/khursani8/malay-llm-lab/issues/22):**
+
+> **Hypothesis:** digit-splitting numbers in the tokenizer gives uniform number coverage at a fertility cost.
+> **Prediction (registered):** fertility 3.30–3.45 c/t, coverage >95%.
+> **Result:** 3.158 c/t — **coverage 100%, but the cost was 46% worse than predicted.**
+> **Verdict:** partial hit; direction right, magnitude wrong.
+
+This discipline produced findings that surprised me. Three highlights:
+
+### 1. The "best" optimizer was the most fragile one
+Muon beat AdamW on validation loss — until I perturbed the weights 10× and re-scored. The clean-loss champion **collapsed**; the boring default won. *(I redefined the objective after this.)* → [issue #20](https://github.com/khursani8/malay-llm-lab/issues/20)
+
+### 2. Nobody chose the defaults
+minimind never sets β₂ or weight decay — it inherits PyTorch's. When I actually swept the learning rate, the "default" was measurably suboptimal. **Defaults are inherited folklore until you ablate them.** → [issue #21](https://github.com/khursani8/malay-llm-lab/issues/21)
+
+### 3. Four silent bugs caught before they cost GPU-hours
+All four trainers had the same hardcoded vocab-size bug. My first YaRN eval was a no-op. A review loop caught a "constant lr" arm that wasn't constant. Each one is a closed issue with the tell that exposed it.
+
+---
+
+## Skills demonstrated
+
+| area | evidence |
+|---|---|
+| **Pretraining from scratch** | tokenizer → packed corpus → 2.5B-token run, holdout ppl 16.0 |
+| **Experiment design** | 35+ pre-registered A/B tests, one factor each, numeric gates |
+| **Evaluation engineering** | shuffle audits, perturbation batteries, memorization probes, leakage detection |
+| **Optimizer analysis** | custom Δθ (angular-update) instrument; fair cross-optimizer comparison protocol |
+| **Production ML ops** | systemd transient services, checkpoint/resume, OOM protection, driver-incident recovery |
+| **Full-stack pipeline** | data engineering → training → evaluation → deployment planning |
+
+---
+
+## How the repo works
+
+```
+exp/NNN-slug/configs/MMM.yaml   one experiment family, one branch, one worktree
+results/evals/                   committed metrics (JSON) — the receipts
+tools/                           eval scripts, instruments, workflow automation
+JOURNEY.md                       the full narrative ledger (35+ experiments)
+blog/                            evidence packs for the writing in progress
+```
+
+**The workflow:**
+1. Open an issue (hypothesis + numeric prediction + close-gate) — *before* running
+2. `tools/new-exp.sh NNN-slug` — scaffold branch, worktree, config stub
+3. Run the experiment; close the issue with a verdict comment
+4. Merge the family via PR with the summary table
+
+This structure is generalized in [khursani8/exp-lab](https://github.com/khursani8/exp-lab) — a reusable template for any experiment-driven project.
+
+---
+
+## Start here
+
+- **[Closed issues](https://github.com/khursani8/malay-llm-lab/issues?q=is%3Aissue+is%3Aclosed)** — every experiment, pre-registered and verdict-closed
+- **[JOURNEY.md](JOURNEY.md)** — the full narrative (start at Stage 1, skim the table)
+- **[Pull requests](https://github.com/khursani8/malay-llm-lab/pulls)** — family summaries with reproduce commands
+
+## License & credits
+
+The upstream pipeline is [minimind](https://github.com/jingyaogong/minimind) by jingyaogong (Apache-2.0). The experiments, instruments, and findings are my own. This repo carries the same license.
